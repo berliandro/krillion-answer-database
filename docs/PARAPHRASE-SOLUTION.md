@@ -125,3 +125,26 @@ lexical layer could be backed by embeddings:
 I found no ANN library was needed at this corpus size (`hnswlib-wasm`, `faiss-wasm`, `usearch`
 were evaluated and rejected as overkill / Node-only). Hosted embedding APIs were worse here
 because a static site cannot hide an API key.
+
+
+## Log-derived query rewrites (2026-11-29)
+
+The paraphrase log (`injection/data/aliases.jsonl`, 10,220 harvested pairs) showed a
+systematic gap the approved 2,808-key alias table could not cover: 870 unique logged
+wordings begin with `Name an example of a/an ...` and target a bank that already exists
+as `Name a/an ...`. Two generic rules were added to `injection/bridge.py` and mirrored in
+`scripts/config.py` (which `derive.py` uses):
+
+```
+^name an example of an  ->  name an
+^name an example of a   ->  name a
+```
+
+Exact banks still win first — `resolve_question()` tries the literal wording before any
+rewrite, so a genuine stored prompt is never altered. Measured against all 10,220 logged
+variants: **5,149 -> 6,019 resolve to a real bank** (+870; +16.9%). Per-rule gains:
+102 (`an`) and 768 (`a`). Twelve other candidate phrasings (`give an example of`,
+`an instance of`, `what is an instance of`) added zero coverage and were not shipped.
+Regression: `tests/test_policy.py::test_log_derived_rewrites` checks both mirrored rule
+lists and the >=800-variant gain. Live bridge check: `Name an example of a Call of Duty
+game` now resolves exactly to `Name a Call of Duty game`.

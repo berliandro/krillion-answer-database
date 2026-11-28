@@ -415,6 +415,11 @@ def log_change(message):
 REWRITES = [
     (r"^what is an example of an ", "name an "),
     (r"^what is an example of a ", "name a "),
+    # Log-derived 2026-11-29: 870 unique logged paraphrases start with
+    # "Name an example of a/an ..." and resolve to the matching bank once
+    # that question phrasing is stripped. Exact banks still win first.
+    (r"^name an example of an ", "name an "),
+    (r"^name an example of a ", "name a "),
     (r"^what is one ", "name a "),
     (r"^name any one ", "name a "),
     (r"^name any ", "name a "),

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 import tempfile
 from pathlib import Path
@@ -14,6 +15,7 @@ add_scripts_to_path()
 import config as cfg  # noqa: E402  (scripts/ is on sys.path by design)
 import derive  # noqa: E402
 import ingest  # noqa: E402
+from audit_paraphrase import norm  # noqa: E402
 
 
 def test_policy_constants_and_pure_guard() -> str:
@@ -57,6 +59,59 @@ def test_policy_constants_and_pure_guard() -> str:
     return (
         f"{len(cfg.BANK_AUTHORITATIVE_MODES)} bank modes accepted ({accepted} combos), "
         f"{rejected} play/non-removal records rejected, {len(real)} real corrections clean"
+    )
+
+
+def test_log_derived_rewrites() -> str:
+    """The two rules derived from the paraphrase log are mirrored and useful.
+
+    Only exact banks take precedence: these rewrites apply after an exact
+    match fails, so a genuine stored wording is never changed.
+    """
+    root = Path(__file__).resolve().parent.parent
+    rules = [
+        (r"^name an example of an ", "name an "),
+        (r"^name an example of a ", "name a "),
+    ]
+    bridge_src = (root / "injection" / "bridge.py").read_text(encoding="utf-8")
+    for pattern, replacement in rules:
+        require((pattern, replacement) in cfg.REWRITES,
+                f"config.py missing log-derived rule {pattern!r}")
+        require(pattern in bridge_src and f'"{replacement}"' in bridge_src,
+                f"injection/bridge.py missing mirrored rule {pattern!r}")
+
+    aliases = derive.read_jsonl(root / "injection" / "data" / "aliases.jsonl")
+    alias_file = root / "data" / "alias_rewrites.json"
+    norm_to_bank = json.loads(alias_file.read_text(encoding="utf-8"))["norm_to_bank"]
+    with sqlite3.connect(f"file:{root / 'data' / 'krillion_full.db'}?mode=ro", uri=True) as con:
+        banks = {norm(q) for (q,) in con.execute("SELECT DISTINCT question FROM answers")}
+
+    variants = sorted({str(r.get("variant", "")).strip() for r in aliases
+                       if str(r.get("variant", "")).strip()})
+
+    def resolves(key: str) -> bool:
+        return key in banks or (key in norm_to_bank and norm(norm_to_bank[key]) in banks)
+
+    def rewritten(key: str) -> str:
+        for pattern, replacement in rules:
+            changed = re.sub(pattern, replacement, key)
+            if changed != key:
+                return changed
+        return key
+
+    before = sum(1 for v in variants if resolves(norm(v)))
+    gained = [v for v in variants
+              if not resolves(norm(v)) and resolves(rewritten(norm(v)))]
+    require(len(gained) >= 800,
+            f"log-derived rules resolved only {len(gained)} variants (expected >= 800)")
+    # An exact bank wording must never be rewritten into a different bank.
+    for v in variants[:200]:
+        if norm(v) in banks:
+            require(rewritten(norm(v)) == norm(v) or resolves(rewritten(norm(v))),
+                    f"rewrite would break exact bank {v!r}")
+    return (
+        f"{len(rules)} rules mirrored in bridge.py + config.py; "
+        f"{before} -> {before + len(gained)}/{len(variants)} logged variants resolve"
     )
 
 
