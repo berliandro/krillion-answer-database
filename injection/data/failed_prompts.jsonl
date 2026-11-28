@@ -73,3 +73,4 @@
 {"at": "2026-11-28T05:23:59Z", "prompt": "What's an example of a compound word that has sun in it?", "reason": "unreachable: bridge offline after 3 attempts"}
 {"at": "2026-11-28T05:24:01Z", "prompt": "Name one thing sold in sheets", "reason": "unreachable: bridge offline after 3 attempts"}
 {"at": "2026-11-28T05:24:01Z", "prompt": "Name one fictional weapon", "reason": "unreachable: bridge offline after 3 attempts"}
+{"at": "2026-11-28T21:21:43Z", "prompt": "Name any one television channel", "reason": "no-match"}
