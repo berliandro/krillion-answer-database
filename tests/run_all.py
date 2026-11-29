@@ -27,6 +27,7 @@ MODULES = (
     ("policy", "test_policy"),
     ("modes", "test_modes"),
     ("krillocity-canonical", "test_krillocity_canonical"),
+    ("replay", "test_replay"),
 )
 
 

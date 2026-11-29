@@ -1,0 +1,346 @@
+{
+  "generated_at": "2026-11-29T00:59:03.058759+00:00",
+  "prompt": "What's an example of a dish made with beef?",
+  "pool": [
+    {
+      "answer": "Beef Hachée",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Idiyappam",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Khashlama",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Konro",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Lagman",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Morcon",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Nacatamales",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Plov",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Shchi",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Sui Mai",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Beef Biryani",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Cannelloni",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Keema Matar",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Laab",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Larb",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Manchurian",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Nasi Goreng",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Pho Bo",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Ravioli",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Szechuan Noodles",
+      "points": 85,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Dip Sandwich",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef On Weck",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Pot Roast Sandwich",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Rendang Curry",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Roulade",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Tongue Sandwich",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Tongue Stew",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Vindaloo",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Wellington Pie",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Bistek",
+      "points": 60,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef And Broccoli",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Bourguignon",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Brisket",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Enchiladas",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Kebab",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Noodle Soup",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Pie",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Bolognese",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Pot Roast",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Shepherd's Pie",
+      "points": 30,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Curry",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Fried Rice",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Sandwich",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Stroganoff",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Wellington",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Chili Con Carne",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Corned Beef Hash",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Philly Cheesesteak",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Roast Beef",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Sloppy Joe",
+      "points": 15,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Stew",
+      "points": 10,
+      "source": "learned"
+    },
+    {
+      "answer": "Beef Tacos",
+      "points": 10,
+      "source": "learned"
+    },
+    {
+      "answer": "Hamburger",
+      "points": 10,
+      "source": "learned"
+    },
+    {
+      "answer": "Meatloaf",
+      "points": 10,
+      "source": "learned"
+    },
+    {
+      "answer": "Steak",
+      "points": 10,
+      "source": "learned"
+    }
+  ],
+  "expected": [
+    "Beef Hachée",
+    "Beef Idiyappam",
+    "Beef Khashlama",
+    "Beef Konro",
+    "Beef Lagman",
+    "Beef Morcon",
+    "Beef Nacatamales",
+    "Beef Plov",
+    "Beef Shchi",
+    "Beef Sui Mai",
+    "Beef Biryani",
+    "Beef Cannelloni",
+    "Beef Keema Matar",
+    "Beef Laab",
+    "Beef Larb",
+    "Beef Manchurian",
+    "Beef Nasi Goreng",
+    "Beef Pho Bo",
+    "Beef Ravioli",
+    "Beef Szechuan Noodles",
+    "Beef Dip Sandwich",
+    "Beef On Weck",
+    "Beef Pot Roast Sandwich",
+    "Beef Rendang Curry",
+    "Beef Roulade",
+    "Beef Tongue Sandwich",
+    "Beef Tongue Stew",
+    "Beef Vindaloo",
+    "Beef Wellington Pie",
+    "Bistek",
+    "Beef And Broccoli",
+    "Beef Bourguignon",
+    "Beef Brisket",
+    "Beef Enchiladas",
+    "Beef Kebab",
+    "Beef Noodle Soup",
+    "Beef Pie",
+    "Bolognese",
+    "Pot Roast",
+    "Shepherd's Pie",
+    "Beef Curry",
+    "Beef Fried Rice",
+    "Beef Sandwich",
+    "Beef Stroganoff",
+    "Beef Wellington",
+    "Chili Con Carne",
+    "Corned Beef Hash",
+    "Philly Cheesesteak",
+    "Roast Beef",
+    "Sloppy Joe",
+    "Beef Stew",
+    "Beef Tacos",
+    "Hamburger",
+    "Meatloaf",
+    "Steak"
+  ],
+  "points_distribution": {
+    "100": 10,
+    "85": 10,
+    "60": 10,
+    "30": 10,
+    "15": 10,
+    "10": 5
+  }
+}

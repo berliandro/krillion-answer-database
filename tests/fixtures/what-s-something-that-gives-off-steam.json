@@ -1,0 +1,514 @@
+{
+  "generated_at": "2026-11-29T01:01:39.570930+00:00",
+  "prompt": "What's something that gives off steam?",
+  "pool": [
+    {
+      "answer": "Chawanmushi",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Modak",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Puto",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Puttu",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Steam Donkey Engine",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Steam Fissure",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Steam Jet Ejector",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Steam-Jacketed Kettle",
+      "points": 100,
+      "source": "bank"
+    },
+    {
+      "answer": "Geothermal Steam Well",
+      "points": 85,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Assam Laksa",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Bone Broth",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Coffee Urn",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Espresso Steam Wand",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Geothermal Station",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Geothermal Vent",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Head",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hokkien Mee",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Pozole",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Rotorua",
+      "points": 60,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Body",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Boiling Water Dispenser",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Camping Kettle",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Cappuccino Machine",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Chai",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Coffee Percolator",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Copper Kettle",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Cow",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Geyser",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Green Tea",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hair Curler",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hair Straightener",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hair Styler",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Humans",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hydroelectric Dam",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Noodles",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Pig",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Ship",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Steamboat",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Steamer",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Turbine",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Wonton Soup",
+      "points": 30,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Baked Goods",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Bath",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Beef Noodle Soup",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Black Tea",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Boat",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Broth",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Bus",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Chamomile Tea",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Chicken",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Chicken Stock",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Clothes Dryer",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Dogs",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Espresso Machine",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hot Bath",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hot Spring",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Human",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Pressure Cooker",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Steam Engine",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Yellowstone",
+      "points": 15,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Bacon",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Boiling Water",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Car",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Coffee",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Eggs",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Electric Kettle",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Engine",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Fire",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hair Dryer",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Hot Water",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Kettle",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Machine",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Oven",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Pot",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Rice",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Shower",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Soup",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Stew",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Stove",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Train",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Truck",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Volcano",
+      "points": 10,
+      "source": "krillocity-other"
+    },
+    {
+      "answer": "Water",
+      "points": 10,
+      "source": "krillocity-other"
+    }
+  ],
+  "expected": [
+    "Chawanmushi",
+    "Modak",
+    "Puto",
+    "Puttu",
+    "Steam Donkey Engine",
+    "Steam Fissure",
+    "Steam Jet Ejector",
+    "Steam-Jacketed Kettle",
+    "Geothermal Steam Well",
+    "Assam Laksa",
+    "Bone Broth",
+    "Coffee Urn",
+    "Espresso Steam Wand",
+    "Geothermal Station",
+    "Geothermal Vent",
+    "Head",
+    "Hokkien Mee",
+    "Pozole",
+    "Rotorua",
+    "Body",
+    "Boiling Water Dispenser",
+    "Camping Kettle",
+    "Cappuccino Machine",
+    "Chai",
+    "Coffee Percolator",
+    "Copper Kettle",
+    "Cow",
+    "Geyser",
+    "Green Tea",
+    "Hair Curler",
+    "Hair Straightener",
+    "Hair Styler",
+    "Humans",
+    "Hydroelectric Dam",
+    "Noodles",
+    "Pig",
+    "Ship",
+    "Steamboat",
+    "Steamer",
+    "Turbine",
+    "Wonton Soup",
+    "Baked Goods",
+    "Bath",
+    "Beef Noodle Soup",
+    "Black Tea",
+    "Boat",
+    "Broth",
+    "Bus",
+    "Chamomile Tea",
+    "Chicken",
+    "Chicken Stock",
+    "Clothes Dryer",
+    "Dogs",
+    "Espresso Machine",
+    "Hot Bath",
+    "Hot Spring",
+    "Human",
+    "Pressure Cooker",
+    "Steam Engine",
+    "Yellowstone",
+    "Bacon",
+    "Boiling Water",
+    "Car",
+    "Coffee",
+    "Eggs",
+    "Electric Kettle",
+    "Engine",
+    "Fire",
+    "Hair Dryer",
+    "Hot Water",
+    "Kettle",
+    "Machine",
+    "Oven",
+    "Pot",
+    "Rice",
+    "Shower",
+    "Soup",
+    "Stew",
+    "Stove",
+    "Train",
+    "Truck",
+    "Volcano",
+    "Water"
+  ],
+  "points_distribution": {
+    "100": 8,
+    "85": 1,
+    "60": 10,
+    "30": 22,
+    "15": 19,
+    "10": 23
+  }
+}
