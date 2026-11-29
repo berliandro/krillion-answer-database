@@ -176,3 +176,17 @@ approves it — aliases stay log-only by default, preserving the project's core 
 - No aliases added to matching from single observations; near-duplicate banks stay separate.
 - Other-player answers go only to the separate Krillocity archive, never the graded 100-point DB.
 - Verify with `python tests/run_all.py`, `python scripts/build.py verify`, and `HEAD == origin/main`.
+
+---
+
+## Held-items decision (2026-11-29)
+
+- **Item 4, SQLite-WASM + FTS5: HELD.** The shipped matcher already narrows candidates with an
+  inverted posting index (166 KB prebuilt, 6,161 questions, 2,092 tokens) and the full suite
+  reports 43/43 recall@10. A ~335-406 kB WASM runtime plus a 2 MB FTS database would raise
+  first-load cost without a measured query-latency win at this corpus size.
+- **Item 5, New-wording discovery feed: HELD.** The harvest phase now discovers new races and
+  wordings automatically into `data/krillocity_prompts.jsonl`; a review UI is premature until
+  that feed shows an unreviewed backlog that affects answer resolution.
+
+Both remain valid future work and are not abandoned.
