@@ -593,6 +593,19 @@ function buildIndex(data) {
   const idf = new Map([...df].map(([t, n]) => [t, Math.log((N + 1) / (n + 1)) + 1]));
   return { docs, idf, def: Math.log(N + 1) + 1, postings };
 }
+// Stage 0: load a prebuilt posting index instead of tokenising every question
+// on first lookup. Falls back to buildIndex(data) if the file is missing/stale.
+async function loadPrebuiltIndex(data) {
+  try {
+    const res = await fetch(new URL('search-index.json', SITE_ROOT), { cache: 'no-store' });
+    if (!res.ok) return null;
+    const j = await res.json();
+    if (!j || j.format !== 'search-postings-v1' || j.count !== data.length) return null;
+    const docs = data.map(d => ({ q: d.q, a: d.a, answers: d.answers || (d.a ? [d.a] : []), norm: normalise(d.q) }));
+    return { docs, idf: new Map(Object.entries(j.idf)), def: j.def,
+      postings: new Map(Object.entries(j.postings)) };
+  } catch (e) { return null; }
+}
 let IDX = null;  // built in init() once search-data.json has loaded
 function idfOf(t) { return IDX.idf.has(t) ? IDX.idf.get(t) : IDX.def; }
 function sharedWeight(qt, ct) {
@@ -631,6 +644,9 @@ function search(query, limit = 10) {
   const out = [];
   for (const i of indices) {
     const d = IDX.docs[i];
+    // Stage 2: tokens/trigrams are only computed for postings candidates.
+    if (!d.tok) d.tok = tokenize(d.q);
+    if (!d.tri) d.tri = trigrams(d.q);
     if (!d.tok.size) continue;
     const sw = sharedWeight(qtok, d.tok);
     let cw = 0; for (const t of d.tok) cw += idfOf(t);
@@ -803,7 +819,7 @@ function updateSwitch() {
 async function ensureLookup() {
   if (CACHE.lookup) { DATA = CACHE.lookup.data; IDX = CACHE.lookup.idx; return CACHE.lookup; }
   const data = await fetchOptionalArray('search-data.v2.json', 'search-data.json');
-  DATA = data; IDX = buildIndex(data);
+  DATA = data; IDX = await loadPrebuiltIndex(data) || buildIndex(data);
   for (const w of ['Name a famous park', 'Name a song', 'Name a country']) search(w);
   CACHE.lookup = { data, idx: IDX, query: '' };
   return CACHE.lookup;
