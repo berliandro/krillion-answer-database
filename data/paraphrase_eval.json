@@ -1,24 +1,29 @@
 {
-  "generated_at": "2026-11-27T16:28:09.714920+00:00",
-  "clusters": 1704,
+  "generated_at": "2026-11-29T01:13:57.419529+00:00",
+  "clusters": 2715,
   "canonical_only": {
     "stats": {
-      "total": 5825,
-      "rank1": 5815,
-      "rank2to5": 6,
+      "total": 10220,
+      "rank1": 10208,
+      "rank2to5": 8,
       "miss": 4
     },
-    "rank1_rate": 0.9983,
+    "rank1_rate": 0.9988,
     "note": "canonical-only proxy; false-merge clusters can make this look worse than the live path"
   },
   "live_bank": {
     "stats": {
-      "total": 5825,
-      "rank1": 5661,
-      "miss": 164
+      "total": 10220,
+      "rank1": 9962,
+      "miss": 258
     },
-    "rank1_rate": 0.9718,
+    "rank1_rate": 0.9748,
     "misses": [
+      {
+        "variant": "What's an example of a film?",
+        "expected": "What's an example of a movie?",
+        "got": "What's an example of a film about dinosaurs or giant monsters?"
+      },
       {
         "variant": "Name an example of a US state",
         "expected": "What's an example of a US state?",
@@ -38,6 +43,26 @@
         "variant": "Name one US state",
         "expected": "What's an example of a US state?",
         "got": "Name one US state east of the Mississippi"
+      },
+      {
+        "variant": "Name an example of a bird beginning with P",
+        "expected": "What's an example of a bird beginning with P?",
+        "got": "Name an example of a bird starting with P"
+      },
+      {
+        "variant": "Name any bird beginning with P",
+        "expected": "What's an example of a bird beginning with P?",
+        "got": "Name any one bird starting with P"
+      },
+      {
+        "variant": "Name any one bird beginning with P",
+        "expected": "What's an example of a bird beginning with P?",
+        "got": "Name any one bird starting with P"
+      },
+      {
+        "variant": "Name one bird beginning with P",
+        "expected": "What's an example of a bird beginning with P?",
+        "got": "Name any one bird starting with P"
       },
       {
         "variant": "Name an example of a body part beginning with H",
@@ -100,74 +125,49 @@
         "got": "Name a card game"
       },
       {
+        "variant": "Name an example of a city beginning with B",
+        "expected": "What's an example of a city beginning with B?",
+        "got": "Name any color beginning with B"
+      },
+      {
+        "variant": "Name any city beginning with B",
+        "expected": "What's an example of a city beginning with B?",
+        "got": "Name any color beginning with B"
+      },
+      {
+        "variant": "Name any one city beginning with B",
+        "expected": "What's an example of a city beginning with B?",
+        "got": "Name any one color beginning with B"
+      },
+      {
+        "variant": "Name one city beginning with B",
+        "expected": "What's an example of a city beginning with B?",
+        "got": "Name any one color beginning with B"
+      },
+      {
+        "variant": "Name an example of a city beginning with L",
+        "expected": "What's an example of a city beginning with L?",
+        "got": "Name a city starting with L"
+      },
+      {
+        "variant": "Name any city beginning with L",
+        "expected": "What's an example of a city beginning with L?",
+        "got": "Name any city starting with L"
+      },
+      {
+        "variant": "Name any one city beginning with L",
+        "expected": "What's an example of a city beginning with L?",
+        "got": "Name any city starting with L"
+      },
+      {
+        "variant": "Name one city beginning with L",
+        "expected": "What's an example of a city beginning with L?",
+        "got": "Name a city starting with L"
+      },
+      {
         "variant": "Name an example of a city whose name begins with M",
         "expected": "What's an example of a city whose name begins with M?",
         "got": "What's an example of a city whose name starts with M?"
-      },
-      {
-        "variant": "Name any city whose name begins with M",
-        "expected": "What's an example of a city whose name begins with M?",
-        "got": "Name a city whose name starts with M"
-      },
-      {
-        "variant": "Name any one city whose name begins with M",
-        "expected": "What's an example of a city whose name begins with M?",
-        "got": "Name a city whose name starts with M"
-      },
-      {
-        "variant": "Name one city whose name begins with M",
-        "expected": "What's an example of a city whose name begins with M?",
-        "got": "Name a city whose name starts with M"
-      },
-      {
-        "variant": "Name an example of a country whose name begins with C",
-        "expected": "What's an example of a country whose name begins with C?",
-        "got": "Name a country whose name starts with C"
-      },
-      {
-        "variant": "Name any country whose name begins with C",
-        "expected": "What's an example of a country whose name begins with C?",
-        "got": "Name a country whose name starts with C"
-      },
-      {
-        "variant": "Name any one country whose name begins with C",
-        "expected": "What's an example of a country whose name begins with C?",
-        "got": "Name one country whose name starts with C"
-      },
-      {
-        "variant": "Name one country whose name begins with C",
-        "expected": "What's an example of a country whose name begins with C?",
-        "got": "Name one country whose name starts with C"
-      },
-      {
-        "variant": "Name an example of a fantasy television show",
-        "expected": "What's an example of a fantasy television show?",
-        "got": "Name an example of a fantasy book series"
-      },
-      {
-        "variant": "Name any fantasy television show",
-        "expected": "What's an example of a fantasy television show?",
-        "got": "Name a fantasy TV show"
-      },
-      {
-        "variant": "Name any one fantasy television show",
-        "expected": "What's an example of a fantasy television show?",
-        "got": "Name one fantasy TV show"
-      },
-      {
-        "variant": "Name one fantasy television show",
-        "expected": "What's an example of a fantasy television show?",
-        "got": "Name one fantasy TV show"
-      },
-      {
-        "variant": "Name an example of a fruit or vegetable that begins with B",
-        "expected": "What's an example of a fruit or vegetable that begins with B?",
-        "got": "What's an example of a fruit or vegetable that starts with B?"
-      },
-      {
-        "variant": "Name any fruit or vegetable that begins with B",
-        "expected": "What's an example of a fruit or vegetable that begins with B?",
-        "got": "Name a fruit or vegetable that starts with B"
       }
     ],
     "note": "top hit from the real 5,810-bank index must share the variant's content token set"
