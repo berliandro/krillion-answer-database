@@ -22,15 +22,46 @@ async function getJson(url) {
   } catch (e) { return { status: 0, error: String(e) }; }
 }
 
+const DISCOVER = process.argv.includes('--discover');
+const HINT = Number(arg('hint', '0')) || 0;
+const MAX_DISCOVER = Number(arg('scan', '600'));
+
+// A race is live when /results?room=race2-1&race=N&m=N:join returns rows.
+// That endpoint also carries the shift token its lineups require.
+async function discoverRaces(hint) {
+  const live = [];
+  const start = hint > 0 ? Math.max(1, hint - 3) : 105700;
+  const end = hint > 0 ? hint + MAX_DISCOVER / 25 + 6 : 108000;
+  for (let base = start; base <= end; base += 25) {
+    const batch = await Promise.all(Array.from({ length: 25 }, async (_, i) => {
+      const race = base + i;
+      const r = await getJson(`${API}/results?room=race2-1&race=${race}&m=${race}:join`);
+      if (r.status === 200 && r.body && Array.isArray(r.body.rows) && r.body.rows.length)
+        return { race, shift: r.body.shift || { s: 0, k: 'Is6n8Pek-bT1XoO_w1QCv7' } };
+      return null;
+    }));
+    live.push(...batch.filter(Boolean));
+  }
+  return live;
+}
+
 (async () => {
+  let races = RACES, shift = { s: 0, k: 'Is6n8Pek-bT1XoO_w1QCv7' };
+  if (DISCOVER) {
+    const live = await discoverRaces(HINT);
+    races = live.map(x => x.race).sort((a, b) => b - a).slice(0, 3);
+    if (live.length) shift = live.find(x => races.includes(x.race)).shift;
+    console.log('[discover] live races=' + JSON.stringify(races) + ' shift=' + JSON.stringify(shift));
+    if (!races.length) { console.log(JSON.stringify({ rooms: ROOMS, races: [], roomsOk: 0, roomsSkip: 0, answersPosted: 0 })); return; }
+  }
   let posted = 0, roomsOk = 0, roomsSkip = 0;
   const jobs = [];
-  for (const race of RACES) for (let i = 1; i <= ROOMS; i++) jobs.push({ room: `race2-${i}`, race });
+  for (const race of races) for (let i = 1; i <= ROOMS; i++) jobs.push({ room: `race2-${i}`, race });
   let cursor = 0;
   const workers = Array.from({ length: CONCURRENCY }, async () => {
     while (cursor < jobs.length) {
       const { room, race } = jobs[cursor++];
-      const lu = await getJson(`${API}/lineup?room=${room}&race=${race}&upto=6&s=0&k=Is6n8Pek-bT1XoO_w1QCv7`);
+      const lu = await getJson(`${API}/lineup?room=${room}&race=${race}&upto=6&s=${shift.s}&k=${encodeURIComponent(shift.k)}`);
       if (lu.status !== 200 || !lu.body || !Array.isArray(lu.body.prompts)) { roomsSkip++; continue; }
       const rs = await getJson(`${API}/results?room=${room}&race=${race}&m=${race}:join`);
       if (rs.status !== 200 || !rs.body || !Array.isArray(rs.body.rows)) { roomsSkip++; continue; }
@@ -56,16 +87,21 @@ async function getJson(url) {
           });
         }
       }
-      for (const body of payloads) {
-        try {
-          const r = await fetch(`${BRIDGE}/api/krillo-answer?t=${TOKEN}`, {
-            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
-          });
-          if (r.ok) posted++;
-        } catch (e) {}
+      // Batch small groups: a large Promise.all of loopback POSTs drops connections.
+      for (let i = 0; i < payloads.length; i += 5) {
+        const rs = await Promise.all(payloads.slice(i, i + 5).map(async body => {
+          try {
+            const r = await fetch(`${BRIDGE}/api/krillo-answers-batch?t=${TOKEN}`, {
+              method: 'POST', headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ answers: [body] }),
+            });
+            return r.ok;
+          } catch (e) { return false; }
+        }));
+        posted += rs.filter(Boolean).length;
       }
     }
   });
   await Promise.all(workers);
-  console.log(JSON.stringify({ rooms: ROOMS, races: RACES, roomsOk, roomsSkip, answersPosted: posted }, null, 2));
+  console.log(JSON.stringify({ rooms: ROOMS, races, shift, roomsOk, roomsSkip, answersPosted: posted }, null, 2));
 })();

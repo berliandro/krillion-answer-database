@@ -1,0 +1,55 @@
+#!/usr/bin/env node
+// Scheduled harvest cycle: discover live races -> harvest -> import -> rebuild.
+// Append-only and idempotent; other-player answers stay in the Krillocity archive.
+const { spawnSync } = require('child_process');
+const path = require('path');
+const ROOT = path.resolve(__dirname, '..');
+function run(cmd, args) {
+  const r = spawnSync(cmd, args, { cwd: ROOT, encoding: 'utf8', timeout: 15 * 60 * 1000 });
+  const out = ((r.stdout || '') + (r.stderr || '')).trim();
+  console.log('[' + cmd + ' ' + args.join(' ') + '] rc=' + r.status);
+  if (out) console.log(out.slice(-2000));
+  return r.status === 0;
+}
+function main() {
+  const harvest = spawnSync('node', [path.join(ROOT, 'scripts', 'harvest_krillocity_others.js'),
+    '--discover', '--rooms', '1000', '--concurrency', '12'],
+    { cwd: ROOT, encoding: 'utf8', timeout: 15 * 60 * 1000 });
+  const hout = ((harvest.stdout || '') + (harvest.stderr || '')).trim();
+  console.log('[harvest] rc=' + harvest.status);
+  if (hout) console.log(hout.slice(-3000));
+  if (harvest.status !== 0) return 1;
+  // The [discover] line also contains a JSON shift object; use the last block.
+  const start = hout.lastIndexOf('\n{') > -1 ? hout.lastIndexOf('\n{') + 1 : hout.indexOf('{');
+  let posted = 0, races = [], shift = { s: 0, k: 'Is6n8Pek-bT1XoO_w1QCv7' };
+  try {
+    if (start > -1) {
+      const summary = JSON.parse(hout.slice(start));
+      posted = summary.answersPosted || 0;
+      races = summary.races || [];
+      shift = summary.shift || shift;
+    }
+  } catch (e) {}
+  console.log('[summary] answersPosted=' + posted + ' races=' + JSON.stringify(races));
+  // Wording harvest: capture new on-screen wordings from the same live races.
+  if (races.length) {
+    const env = Object.assign({}, process.env, {
+      KRILLO_SHIFT_S: String(shift.s), KRILLO_SHIFT_K: String(shift.k),
+      KRILLO_PASSES: '1', KRILLO_CONCURRENCY: '12',
+    });
+    const phr = spawnSync('node', [path.join(ROOT, 'scripts', 'harvest_krillocity_prompts.js'),
+      '--race', String(races[0]), '--max-room', '1000'],
+      { cwd: ROOT, encoding: 'utf8', timeout: 15 * 60 * 1000, env });
+    const pout = ((phr.stdout || '') + (phr.stderr || '')).trim();
+    console.log('[wording-harvest] rc=' + phr.status);
+    if (pout) console.log(pout.slice(-1200));
+  }
+  if (!posted) { console.log('[summary] no other-player answers; continuing with import/rebuild'); }
+  if (!run('python', ['scripts/krillion_db.py', 'import'])) return 1;
+  if (!run('python', ['scripts/build_static.py'])) return 1;
+  if (!run('python', ['scripts/build_krillion_site.py'])) return 1;
+  if (!run('python', ['scripts/build.py', 'verify'])) return 1;
+  console.log('[summary] cycle complete');
+  return 0;
+}
+process.exit(main());
