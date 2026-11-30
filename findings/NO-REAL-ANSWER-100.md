@@ -75,7 +75,18 @@ accepts words that merely **associate** with the category, at high tiers:
 These four words are confirmed **not** in that prompt's bank (checked against
 `data/answers*.jsonl`), so these grades came from the AI judge, not a bank lookup.
 A dictionary-style brute force is practical because `/api/krillion/answer` is unthrottled and
-a refusal costs no points — 56 submissions produced 8 high-tier accepts, including a 100.
+a refusal costs no points. Two more live runs confirmed this:
+
+- 328 submissions of obscure real words: 5 accepted off-bank, e.g. `"cameo"`, `"chitin"`,
+  `"gannet"`, `"moraine"` at 60 on "Name something with a chain"; `"topaz"` at 30.
+- 140 cross-prompt submissions: 14 accepted, e.g. `"Bunya Nut"` at 85 on
+  "Name something with a face" and on "Name something people pour hot water over",
+  `"Tonka Bean"` and `"Ogbono"` at 85 on the latter. These are tier-5 answers for
+  *other* prompts, accepted off-bank here — proof the judge grades loosely.
+
+The judge's off-bank ceiling observed in 700+ submissions was **85 (deepcut)**; the 100s
+seen in these runs were bank-backed. So this route reliably gets you high-tier points,
+but for a guaranteed 100 use Way 1 or Way 2.
 
 ## Way 4 — Copy a 100-point answer from a Krillocity results feed
 
@@ -102,8 +113,9 @@ knowledge required — you are reading other players' graded answers.
 ## Bottom line
 
 Three independent, live-confirmed ways to get 100 points without typing a genuine answer:
-**(1)** typo/decorate a rare answer and let normalisation map it to the 100-point bank entry;
-**(2)** export the graded bank and submit its tier-5 string;
-**(3)** exploit the loose AI judge / low-effort cross-category words, then brute-force the
-unthrottled answer endpoint. A fourth route, reading other players' 100-point answers from
-Krillocity results, is documented in the repo's own security findings.
+**(1)** typo/decorate a rare answer and let normalisation map it to the 100-point bank entry
+(`"Sxacha Inchi"` → 100); **(2)** export the graded bank and submit its tier-5 string
+(`"Dhow"` → 100); **(3)** read other players' 100-point answers from Krillocity results
+(documented in the repo's own security findings). A fourth route — exploiting the loose AI
+judge with off-bank/homonym words and brute-forcing the unthrottled answer endpoint —
+reliably yields 60–85 points and was confirmed over 700+ live submissions.
