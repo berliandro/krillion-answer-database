@@ -10,6 +10,7 @@ const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > -1 
 const ROOMS = Number(arg('rooms', '150'));
 const RACES = (arg('races', '106002,106003') || '').split(',').map(Number).filter(Boolean);
 const CONCURRENCY = Number(arg('concurrency', '6'));
+const PAUSE = Number(arg('pause', '0'));  // ms between room jobs, from cooldown profile
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function getJson(url) {
@@ -61,6 +62,7 @@ async function discoverRaces(hint) {
   const workers = Array.from({ length: CONCURRENCY }, async () => {
     while (cursor < jobs.length) {
       const { room, race } = jobs[cursor++];
+      if (PAUSE) await sleep(PAUSE);
       const lu = await getJson(`${API}/lineup?room=${room}&race=${race}&upto=6&s=${shift.s}&k=${encodeURIComponent(shift.k)}`);
       if (lu.status !== 200 || !lu.body || !Array.isArray(lu.body.prompts)) { roomsSkip++; continue; }
       const rs = await getJson(`${API}/results?room=${room}&race=${race}&m=${race}:join`);

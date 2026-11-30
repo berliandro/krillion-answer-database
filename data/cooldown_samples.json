@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-11-30T14:36:44.986651+00:00",
+  "policy": "GET-only read-only probe",
+  "race": 106753,
+  "rooms_probed": 60,
+  "ok": 60,
+  "throttled": 0,
+  "wait_samples": 0,
+  "wait_p50_ms": 0,
+  "wait_p95_ms": 0,
+  "recommended_batch": 48,
+  "recommended_pause_ms": 200
+}

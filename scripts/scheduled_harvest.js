@@ -12,8 +12,16 @@ function run(cmd, args) {
   return r.status === 0;
 }
 function main() {
+  // Pacing from the measured cooldown profile, with conservative fallbacks.
+  let batch = 12, pause = 0;
+  try {
+    const prof = JSON.parse(require('fs').readFileSync(path.join(ROOT, 'data', 'cooldown_samples.json'), 'utf8'));
+    batch = Math.max(4, Math.min(16, Math.round((prof.recommended_batch || 12) / 3)));
+    pause = Math.max(0, Math.min(500, prof.recommended_pause_ms || 0));
+  } catch (e) {}
+  console.log('[pacing] concurrency=' + batch + ' pause_ms=' + pause);
   const harvest = spawnSync('node', [path.join(ROOT, 'scripts', 'harvest_krillocity_others.js'),
-    '--discover', '--rooms', '1000', '--concurrency', '12'],
+    '--discover', '--rooms', '1000', '--concurrency', String(batch), '--pause', String(pause)],
     { cwd: ROOT, encoding: 'utf8', timeout: 15 * 60 * 1000 });
   const hout = ((harvest.stdout || '') + (harvest.stderr || '')).trim();
   console.log('[harvest] rc=' + harvest.status);
