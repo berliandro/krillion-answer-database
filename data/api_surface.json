@@ -1,0 +1,152 @@
+{
+  "generated_at": "2026-11-30T14:11:33.440025+00:00",
+  "policy": "GET-only read-only probe; no answer submissions, no mode joins",
+  "probes": 10,
+  "known_endpoints": [
+    "/api/krillion/answers",
+    "/api/krillion/blitz/daily",
+    "/api/krillion/blitz/lineup",
+    "/api/krillion/blitz/results",
+    "/api/krillion/blitz/rooms"
+  ],
+  "new_endpoints": [],
+  "status_counts": {
+    "200": 3,
+    "400": 4,
+    "404": 2,
+    "405": 1
+  },
+  "results": [
+    {
+      "endpoint": "/api/krillion/answers",
+      "params": {
+        "prompt": "x",
+        "ticket": "x"
+      },
+      "status": 400,
+      "shape": {
+        "error": "str"
+      },
+      "sample": "{\"error\":\"bad prompt\"}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/answers",
+      "params": {
+        "q": "x"
+      },
+      "status": 400,
+      "shape": {
+        "error": "str"
+      },
+      "sample": "{\"error\":\"bad prompt\"}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/answers",
+      "params": {},
+      "status": 400,
+      "shape": {
+        "error": "str"
+      },
+      "sample": "{\"error\":\"bad prompt\"}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/lineup",
+      "params": {
+        "room": "race2-1",
+        "race": "106238",
+        "upto": "1"
+      },
+      "status": 404,
+      "shape": {
+        "error": "str"
+      },
+      "sample": "{\"error\":\"not this race\"}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/lineup",
+      "params": {
+        "room": "race2-1",
+        "race": "106238",
+        "upto": "1",
+        "s": "0",
+        "k": "Is6n8Pek-bT1XoO_w1QCv7"
+      },
+      "status": 404,
+      "shape": {
+        "error": "str"
+      },
+      "sample": "{\"error\":\"not this race\"}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/lineup",
+      "params": {
+        "room": "race2-1",
+        "upto": "1"
+      },
+      "status": 400,
+      "shape": {
+        "error": "str"
+      },
+      "sample": "{\"error\":\"bad slot\"}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/results",
+      "params": {
+        "room": "race2-1",
+        "race": "106238",
+        "m": "106238:join"
+      },
+      "status": 200,
+      "shape": {
+        "rows": 0,
+        "shift": 2,
+        "at": "int"
+      },
+      "sample": "{\"rows\":[],\"shift\":{\"s\":0,\"k\":\"Is6n8Pek-bT1XoO_w1QCv7\"},\"at\":1796047895849}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/results",
+      "params": {
+        "room": "race2-1",
+        "race": "106238",
+        "s": "0",
+        "k": "Is6n8Pek-bT1XoO_w1QCv7",
+        "m": "106238:join"
+      },
+      "status": 200,
+      "shape": {
+        "rows": 0,
+        "shift": 2,
+        "at": "int"
+      },
+      "sample": "{\"rows\":[],\"shift\":{\"s\":0,\"k\":\"Is6n8Pek-bT1XoO_w1QCv7\"},\"at\":1796047897057}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/rooms",
+      "params": {},
+      "status": 200,
+      "shape": {
+        "rooms": 5,
+        "at": "int"
+      },
+      "sample": "{\"rooms\":{\"race2-1\":12,\"race2-2\":16,\"race2-3\":13,\"race2-5\":9,\"~private\":66},\"at\":1796047897813}",
+      "wait": null
+    },
+    {
+      "endpoint": "/api/krillion/blitz/daily",
+      "params": {},
+      "status": 405,
+      "shape": {},
+      "sample": "",
+      "wait": null
+    }
+  ]
+}
