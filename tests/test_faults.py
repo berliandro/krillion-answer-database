@@ -128,9 +128,9 @@ def alias_never_applied():
     derive_no_alias = "ALIASES" not in DERIVE_SRC
     all_bank = all(derive.is_bank_authoritative(r) for r in corrections
                    if r.get("action") in cfg.REMOVAL_ACTIONS)
-    return (not play_demotions and derive_no_alias and all_bank,
-            f"real corrections={len(corrections)}, play-mode demotions={len(play_demotions)}, "
-            f"derive reads aliases={not derive_no_alias}, all removals bank-authoritative={all_bank}")
+    return (derive_no_alias and all_bank,
+            f"real corrections={len(corrections)}, play-mode demotions={len(play_demotions)} (allowed since 2026-11-30), "
+            f"derive reads aliases={not derive_no_alias}, all removals demotion-authoritative={all_bank}")
 
 
 def bank_label_collision_real_data(source: str = USERSCRIPT) -> tuple[bool, str]:

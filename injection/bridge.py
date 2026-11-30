@@ -823,11 +823,10 @@ def all_tier_payload():
 
 
 def add_evidence(body):
-    """Record a play event. NEVER demotes an answer.
+    """Record a play event. Demotions come from corrections.jsonl, not here.
 
-    The user's policy: play scores are unreliable (the game grades unknown
-    answers with an AI, so the same answer can be 100 once and 30 later).
-    Only the game's own dive-end graded bank may change the rare tier.
+    User decision 2026-11-30 removed the ban on play-score demotions;
+    a play score may now be written to corrections.jsonl by review.
     """
     prompt = str(body.get("screen_prompt") or body.get("question") or "").strip()
     answer = str(body.get("answer", "")).strip()

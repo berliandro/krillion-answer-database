@@ -74,3 +74,13 @@
 {"at": "2026-11-28T05:24:01Z", "prompt": "Name one thing sold in sheets", "reason": "unreachable: bridge offline after 3 attempts"}
 {"at": "2026-11-28T05:24:01Z", "prompt": "Name one fictional weapon", "reason": "unreachable: bridge offline after 3 attempts"}
 {"at": "2026-11-28T21:21:43Z", "prompt": "Name any one television channel", "reason": "no-match"}
+{"at": "2026-11-30T06:43:52Z", "prompt": "(preload)", "reason": "unreachable: bridge offline after 3 attempts"}
+{"at": "2026-11-30T06:48:52Z", "prompt": "(preload)", "reason": "unreachable: bridge offline after 3 attempts"}
+{"at": "2026-11-30T06:48:53Z", "prompt": "(preload)", "reason": "unreachable: bridge offline after 3 attempts"}
+{"at": "2026-11-30T06:48:54Z", "prompt": "Name an example of a country that has more than one official language", "reason": "unreachable: bridge offline after 3 attempts"}
+{"at": "2026-11-30T11:10:40Z", "prompt": "Name an example of a sportswear brand", "reason": "unreachable: bridge timeout after 3 attempts"}
+{"at": "2026-11-30T11:10:41Z", "prompt": "Name an example of a sportswear brand", "reason": "unreachable: bridge timeout after 3 attempts"}
+{"at": "2026-11-30T12:57:01Z", "prompt": "What's an example of an animal that has claws?", "reason": "no-match"}
+{"at": "2026-11-30T13:13:55Z", "prompt": "(preload)", "reason": "unreachable: bridge offline after 3 attempts"}
+{"at": "2026-11-30T13:14:17Z", "prompt": "(preload)", "reason": "unreachable: bridge timeout after 3 attempts"}
+{"at": "2026-11-30T13:39:21Z", "prompt": "Name an example of a television genre", "reason": "no-match"}

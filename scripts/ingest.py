@@ -3,10 +3,10 @@
 
 Every ``data/answers*.jsonl`` file is imported with INSERT OR IGNORE, so source
 logs are never rewritten and duplicate (question, answer) pairs are harmless.
-The only mutation of tier data is an authoritative demotion from
+The only mutation of tier data is a demotion from
 ``injection/data/corrections.jsonl``; a record qualifies ONLY when its action
-is a removal AND its mode names the game's graded bank. Play scores, evidence
-rows and other players' answers can never demote anything here.
+is a removal and its mode is demotion-authoritative. User decision 2026-11-30
+removed the former ban on play-score demotions; bank and play modes both qualify.
 """
 from __future__ import annotations
 
@@ -29,10 +29,10 @@ def init() -> None:
 
 
 def apply_bank_demotions(c: sqlite3.Connection, path=None) -> int:
-    """Demote only game-bank-authoritative (question, answer) pairs.
+    """Demote authoritative (question, answer) pairs.
 
-    Returns the number of Full DB rows actually demoted. Returns 0 for any
-    play-based correction, which is the standing user policy.
+    Returns the number of Full DB rows actually demoted. Both bank and
+    play modes qualify since the 2026-11-30 policy change.
     """
     path = cfg.CORRECTIONS if path is None else Path(path)
     if not path.exists():

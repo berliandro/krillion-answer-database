@@ -42,7 +42,7 @@ I kept two tiers deliberately separate, because completeness and speed pull in o
 | Search DB | One answer per question | What the small search site reads |
 | Krillion-only DB | Only the One-in-a-Krillion answers | Source for the second, rare-answers site |
 
-The Search DB keeps the rare answer when one exists, otherwise the shortest answer, and is rebuilt from the Full DB after each import. During import the tool also reads `injection/data/corrections.jsonl`, an append-only list of demotions gathered from the bridge. A `(question, answer)` pair listed there gets `is_krillion = 0` before the indexes are rebuilt, so it disappears from the rare-answers site. The bridge itself only reads the rare-answers database; it never writes to it. Play scores never demote an answer — the game's AI grading is inconsistent, so only its own dive-end graded bank is authoritative.
+The Search DB keeps the rare answer when one exists, otherwise the shortest answer, and is rebuilt from the Full DB after each import. During import the tool also reads `injection/data/corrections.jsonl`, an append-only list of demotions gathered from the bridge. A `(question, answer)` pair listed there gets `is_krillion = 0` before the indexes are rebuilt, so it disappears from the rare-answers site. The bridge itself only reads the rare-answers database; it never writes to it. Play scores can now demote an answer — a 2026-11-30 user decision removed the former ban; only removal records in `corrections.jsonl` demote.
 
 ## Three pages from one template
 

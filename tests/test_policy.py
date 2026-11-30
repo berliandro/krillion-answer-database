@@ -20,8 +20,8 @@ from audit_paraphrase import norm  # noqa: E402
 
 def test_policy_constants_and_pure_guard() -> str:
     require(
-        cfg.BANK_AUTHORITATIVE_MODES.isdisjoint(cfg.PLAY_MODES),
-        "BANK_AUTHORITATIVE_MODES overlaps PLAY_MODES",
+        cfg.DEMOTION_AUTHORITATIVE_MODES == cfg.BANK_AUTHORITATIVE_MODES | cfg.PLAY_AUTHORITATIVE_MODES,
+        "DEMOTION_AUTHORITATIVE_MODES must include bank and play modes since 2026-11-30",
     )
     require(cfg.REMOVAL_ACTIONS == frozenset({"remove", "demote"}), "unexpected REMOVAL_ACTIONS")
 
@@ -34,12 +34,12 @@ def test_policy_constants_and_pure_guard() -> str:
             )
             accepted += 1
     rejected = 0
-    for mode in cfg.PLAY_MODES:
+    for mode in cfg.PLAY_AUTHORITATIVE_MODES:
         require(
-            not derive.is_bank_authoritative({"action": "remove", "mode": mode}),
-            f"play mode accepted as bank-authoritative: {mode!r}",
+            derive.is_bank_authoritative({"action": "remove", "mode": mode}),
+            f"play mode rejected after the 2026-11-30 policy change: {mode!r}",
         )
-        rejected += 1
+        accepted += 1
     for action in ("add", "keep", "note", "evidence"):
         require(
             not derive.is_bank_authoritative({"action": action, "mode": "bank"}),
@@ -57,8 +57,9 @@ def test_policy_constants_and_pure_guard() -> str:
     require(not bad, f"{len(bad)} non-authoritative records in {cfg.CORRECTIONS}")
 
     return (
-        f"{len(cfg.BANK_AUTHORITATIVE_MODES)} bank modes accepted ({accepted} combos), "
-        f"{rejected} play/non-removal records rejected, {len(real)} real corrections clean"
+        f"{len(cfg.DEMOTION_AUTHORITATIVE_MODES)} demotion modes accepted ({accepted} combos), "
+        f"{rejected} non-removal records rejected, {len(real)} real corrections clean "
+        f"(play demotions allowed since 2026-11-30)"
     )
 
 
@@ -131,6 +132,6 @@ def test_policy_demotion_probe() -> str:
             c.execute("INSERT INTO answers VALUES('Q', 'B', 1)")
             demoted = ingest.apply_bank_demotions(c, probe)
             tiers = dict(c.execute("SELECT answer, is_krillion FROM answers").fetchall())
-    require(demoted == 1, f"expected exactly 1 bank demotion, got {demoted}")
-    require(tiers == {"A": 1, "B": 0}, f"play answer demoted or bank answer kept: {tiers}")
-    return "play record rejected, bank record demoted (in-memory DB probe)"
+    require(demoted == 2, f"expected play + bank demotions (2), got {demoted}")
+    require(tiers == {"A": 0, "B": 0}, f"both play and bank answers should be demoted: {tiers}")
+    return "play and bank records both demote (in-memory DB probe)"

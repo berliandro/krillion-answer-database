@@ -174,13 +174,13 @@ def check_corrections() -> bool:
     for rec in bad[:5]:
         print(f"[verify]   REJECT mode={rec.get('mode')!r} action={rec.get('action')!r}")
 
-    # Behavioural probe: a play record must not demote; a bank record must.
+    # Behavioural probe: bank and play records both demote since 2026-11-30.
     with tempfile.TemporaryDirectory() as td:
         probe = Path(td) / "corrections.jsonl"
         probe.write_text(
             json.dumps({"question": "Q", "answer": "A", "action": "remove", "mode": "play"})
             + "\n"
-            + json.dumps({"question": "Q", "answer": "A", "action": "remove", "mode": "bank"})
+            + json.dumps({"question": "Q", "answer": "B", "action": "remove", "mode": "bank"})
             + "\n",
             encoding="utf-8",
         )
@@ -189,9 +189,10 @@ def check_corrections() -> bool:
                 "CREATE TABLE answers(question TEXT, answer TEXT, is_krillion INTEGER)"
             )
             c.execute("INSERT INTO answers VALUES('Q', 'A', 1)")
+            c.execute("INSERT INTO answers VALUES('Q', 'B', 1)")
             demoted = ingest.apply_bank_demotions(c, probe)
-    ok = demoted == 1
-    print(f"[verify] policy: demotion probe (play rejected, bank applied)={'ok' if ok else 'FAIL'}")
+    ok = demoted == 2
+    print(f"[verify] policy: demotion probe (play + bank applied)={'ok' if ok else 'FAIL'}")
     return not bad and ok
 
 

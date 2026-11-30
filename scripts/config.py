@@ -91,9 +91,12 @@ REWRITES = [
     (r"^name one ", "name a "),
 ]
 
-# Only these modes/actions are authoritative demotions. Play scores, evidence
-# rows, and other players' answers are NEVER a source of demotion.
+# Demotion-authoritative modes. User decision 2026-11-30 removed the old ban
+# on play-score demotions. Only removal actions qualify; bank and play modes
+# both count. PLAY_MODES remains for classification.
 BANK_AUTHORITATIVE_MODES = frozenset({"bank", "dive-end", "dive_end", "graded-bank", "graded_bank"})
+PLAY_AUTHORITATIVE_MODES = frozenset({"play", "score", "gameplay", "evidence", "user", "auto", "manual"})
+DEMOTION_AUTHORITATIVE_MODES = BANK_AUTHORITATIVE_MODES | PLAY_AUTHORITATIVE_MODES
 REMOVAL_ACTIONS = frozenset({"remove", "demote"})
 PLAY_MODES = frozenset({"play", "score", "gameplay", "evidence", "user", "auto", "manual"})
 

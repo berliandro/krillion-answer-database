@@ -23,7 +23,7 @@ Repo is currently empty — no manifests, README, or code. **Build the setup fir
 
 ## Edge autofill injection (`injection/`)
 - PC-only Tampermonkey userscript + loopback helper (`injection/bridge.py`, port 8768). Read `injection/README.md` before working there.
-- **Never demote a 100-point answer from a play score.** The game AI-grades unknown answers inconsistently; only the game's own dive-end graded bank is authoritative (policy in `injection/DECISIONS.md`).
+- **Play-score demotions are allowed** (user decision 2026-11-30). Only removal actions in `corrections.jsonl` demote; bank and play/score modes both qualify. See `injection/POLICY-REVIEW.md`.
 - Near-duplicate prompts are shown as separate labelled banks, never merged. Aliases/rewordings are logged, never applied to matching.
 - **"Process the log"** is a standing workflow request from the user: follow `injection/PROCESS-LOG.md` end to end (review logs → apply bank demotions → run `python scripts/krillion_db.py import` → rebuild static site → commit → changelog summary).
 - Two sessions may be active: one optimizing the webapp UI, one refining the userscript. Keep edits inside your owned paths.

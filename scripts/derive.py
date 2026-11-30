@@ -118,10 +118,14 @@ def read_jsonl(path: Path) -> list[dict]:
 
 
 def is_bank_authoritative(rec: dict) -> bool:
-    """True only for a dive-end / graded-bank demotion record."""
+    """True for any demotion-authoritative record (bank or play score).
+
+    The former play-score ban was removed by user decision 2026-11-30.
+    Only removal actions qualify. Name kept for compatibility.
+    """
     return (
         str(rec.get("action", "")).strip().lower() in cfg.REMOVAL_ACTIONS
-        and str(rec.get("mode", "")).strip().lower() in cfg.BANK_AUTHORITATIVE_MODES
+        and str(rec.get("mode", "")).strip().lower() in cfg.DEMOTION_AUTHORITATIVE_MODES
     )
 
 

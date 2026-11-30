@@ -82,7 +82,7 @@ part was meant unless a step was genuinely blocked.
 
 ## Rules I kept
 
-- I did not demote an answer because of a play score (`points < 100` in evidence).
+- Play-score demotions are allowed since 2026-11-30; only removal records in `corrections.jsonl` demote.
 - I did not add an alias to the matcher from a single 100-point observation.
 - I did not edit files owned by the webapp optimizer session while it was active
   (`README.md`, `index.html`, `scripts/krillion_db.py`, site templates, etc.)

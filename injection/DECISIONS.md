@@ -89,10 +89,9 @@ text) before calling the shared matcher, so I never modified the optimizer's mat
 
 ## Decisions made (2026-11-21)
 
-1. **I kept play scores out of demotions.** I let only the game's own dive-end graded bank
-   change the rare tier. The game grades unknown answers with AI, so the same
-   answer can be 100 once and 30 or 85 the next time. I treated a low play score as
-   evidence only.
+1. **REMOVED 2026-11-30: I kept play scores out of demotions.** User decision reversed this.
+   Play scores may now demote through `corrections.jsonl`; both bank and play modes are
+   demotion-authoritative. Only removal actions qualify. See `injection/POLICY-REVIEW.md`.
 2. **I never pinned aliases.** I recorded the on-screen wording and which bank scored
    100, but I did not add it to the matcher. Aliases stayed as log data only.
 3. **I allowed fetching missing prompts.** When a prompt had no bank, I let the PC helper
