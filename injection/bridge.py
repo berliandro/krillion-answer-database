@@ -7,6 +7,7 @@ injection/data/ and injection/CHANGELOG.md.
 
 Run:  python injection/bridge.py        (listens on 127.0.0.1:8768)
 """
+import gzip
 import hashlib
 import importlib.util
 import json
@@ -126,6 +127,7 @@ ALL_QUESTIONS = []
 # scripts/apply_paraphrase_policy.py; exact bank match still wins first.
 ALIAS_REWRITES = {}
 ALIAS_REWRITES_PATH = DATA_DIR / "alias_rewrites.json"
+ALL_BYTES_CACHE = {}  # etag -> serialized /api/all bytes
 normalise = lambda s: " ".join(str(s).strip().lower().split())
 
 INDEX_PATH = DATA_DIR / "matcher_index.json"
@@ -1399,15 +1401,44 @@ class Handler(BaseHTTPRequestHandler):
             })
             return
         if parsed.path == "/api/all":
-            resp = {"ok": True, "data": all_answers_payload()}
             version, etag, _counts = manifest_meta()
-            # Omitted entirely when the build worker has not produced a
-            # manifest yet, so old clients see exactly the legacy payload.
-            if version is not None:
-                resp["version"] = version
-            if etag is not None:
-                resp["etag"] = etag
-            self._send(200, resp)
+            if etag and self.headers.get("If-None-Match", "").strip('"') == etag:
+                self.send_response(304)
+                self.send_header("ETag", '"' + etag + '"')
+                self.send_header("Cache-Control", "public, max-age=3600")
+                self.end_headers()
+                return
+            raw = ALL_BYTES_CACHE.get(etag or "legacy")
+            if raw is None:
+                resp = {"ok": True, "data": all_answers_payload()}
+                # Omitted entirely when the build worker has not produced a
+                # manifest yet, so old clients see exactly the legacy payload.
+                if version is not None:
+                    resp["version"] = version
+                if etag is not None:
+                    resp["etag"] = etag
+                raw = json.dumps(resp, ensure_ascii=False).encode("utf-8")
+                if len(ALL_BYTES_CACHE) > 4:
+                    ALL_BYTES_CACHE.clear()
+                ALL_BYTES_CACHE[etag or "legacy"] = raw
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Cache-Control", "public, max-age=3600")
+            if etag:
+                self.send_header("ETag", '"' + etag + '"')
+            if "gzip" in self.headers.get("Accept-Encoding", "").lower():
+                body = gzip.compress(raw, compresslevel=6)
+                self.send_header("Content-Encoding", "gzip")
+                self.send_header("Vary", "Accept-Encoding, Origin")
+            else:
+                body = raw
+                self.send_header("Vary", "Origin")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            try:
+                self.wfile.write(body)
+            except OSError:
+                return
             return
         if parsed.path == "/api/all-tier":
             version, etag, rows = all_tier_payload()
