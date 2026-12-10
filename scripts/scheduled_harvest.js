@@ -4,6 +4,16 @@
 const { spawnSync } = require('child_process');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
+// The Windows Store python.exe alias can sit on PATH without a real Python
+// behind it, so probe candidates and use the first one that actually runs.
+function pythonCmd() {
+  for (const cmd of ['py', 'python', 'python3']) {
+    const r = spawnSync(cmd, ['-c', 'import sys; print(sys.version.split()[0])'], { encoding: 'utf8' });
+    if (r.status === 0) return cmd;
+  }
+  console.log('[python] no working Python interpreter found');
+  return null;
+}
 function run(cmd, args) {
   const r = spawnSync(cmd, args, { cwd: ROOT, encoding: 'utf8', timeout: 15 * 60 * 1000 });
   const out = ((r.stdout || '') + (r.stderr || '')).trim();
@@ -53,10 +63,16 @@ function main() {
     if (pout) console.log(pout.slice(-1200));
   }
   if (!posted) { console.log('[summary] no other-player answers; continuing with import/rebuild'); }
-  if (!run('python', ['scripts/krillion_db.py', 'import'])) return 1;
-  if (!run('python', ['scripts/build_static.py'])) return 1;
-  if (!run('python', ['scripts/build_krillion_site.py'])) return 1;
-  if (!run('python', ['scripts/build.py', 'verify'])) return 1;
+  const PY = pythonCmd();
+  if (!PY) return 1;
+  if (!run(PY, ['scripts/krillion_db.py', 'import'])) return 1;
+  if (!run(PY, ['scripts/build_static.py'])) return 1;
+  if (!run(PY, ['scripts/build_krillion_site.py'])) return 1;
+  // Refresh manifest + tier snapshot AFTER the site JSONs exist so their
+  // hashes are recorded accurately, then verify and publish the result.
+  if (!run(PY, ['scripts/build.py', 'emit'])) return 1;
+  if (!run(PY, ['scripts/build.py', 'verify'])) return 1;
+  if (!run(PY, ['scripts/build.py', 'publish'])) return 1;
   console.log('[summary] cycle complete');
   return 0;
 }
