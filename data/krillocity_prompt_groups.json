@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-27T18:15:37.796528+00:00",
+  "generated_at": "2026-12-10T13:18:07.227916+00:00",
   "threshold": 0.8,
-  "exact_unique": 12972,
-  "clusters": 2752,
-  "multi_variant_clusters": 2715,
-  "variants_collapsed": 10220,
+  "exact_unique": 13067,
+  "clusters": 2766,
+  "multi_variant_clusters": 2731,
+  "variants_collapsed": 10301,
   "groups": [
     {
       "canonical": "What's an example of a movie with a single-word title?",
@@ -523,6 +523,28 @@
       ],
       "races": [
         105790
+      ]
+    },
+    {
+      "canonical": "What's an example of a city located in the United States?",
+      "variants": [
+        "What's an example of a city located in the United States?",
+        "Name an example of a city in the United States",
+        "Name an example of a city located in the United States",
+        "Name any city in the United States",
+        "Name any city located in the United States",
+        "Name any one city in the United States",
+        "Name any one city located in the United States",
+        "Name one city in the United States",
+        "Name one city located in the United States",
+        "What's an example of a city in the United States?"
+      ],
+      "count": 10,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105842
       ]
     },
     {
@@ -2588,6 +2610,29 @@
       ]
     },
     {
+      "canonical": "What's an example of an animated movie?",
+      "variants": [
+        "What's an example of an animated movie?",
+        "Name an example of an animated film",
+        "Name an example of an animated movie",
+        "Name any animated film",
+        "Name any animated movie",
+        "Name any one animated film",
+        "Name any one animated movie",
+        "Name one animated film",
+        "Name one animated movie",
+        "What's an example of an animated film?"
+      ],
+      "count": 10,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
+      ]
+    },
+    {
       "canonical": "What's an example of an island located in Oceania?",
       "variants": [
         "What's an example of an island located in Oceania?",
@@ -4338,6 +4383,23 @@
       ],
       "races": [
         105795
+      ]
+    },
+    {
+      "canonical": "What's an example of a Samsung product?",
+      "variants": [
+        "What's an example of a Samsung product?",
+        "Name an example of a Samsung product",
+        "Name any Samsung product",
+        "Name any one Samsung product",
+        "Name one Samsung product"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -7744,6 +7806,23 @@
       ]
     },
     {
+      "canonical": "What's an example of a chemical element not ending in -ium?",
+      "variants": [
+        "What's an example of a chemical element not ending in -ium?",
+        "Name an example of a chemical element not ending in -ium",
+        "Name any chemical element not ending in -ium",
+        "Name any one chemical element not ending in -ium",
+        "Name one chemical element not ending in -ium"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105843
+      ]
+    },
+    {
       "canonical": "What's an example of a chemical element?",
       "variants": [
         "What's an example of a chemical element?",
@@ -10782,6 +10861,24 @@
       ]
     },
     {
+      "canonical": "What's an example of a dish made with beef?",
+      "variants": [
+        "What's an example of a dish made with beef?",
+        "Name an example of a dish made with beef",
+        "Name any dish made with beef",
+        "Name any one dish made with beef",
+        "Name one dish made with beef"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
+      ]
+    },
+    {
       "canonical": "What's an example of a dish made with cheese?",
       "variants": [
         "What's an example of a dish made with cheese?",
@@ -10915,6 +11012,23 @@
       ],
       "races": [
         105782
+      ]
+    },
+    {
+      "canonical": "What's an example of a dish people eat with a squeeze of lime?",
+      "variants": [
+        "What's an example of a dish people eat with a squeeze of lime?",
+        "Name an example of a dish people eat with a squeeze of lime",
+        "Name any dish people eat with a squeeze of lime",
+        "Name any one dish people eat with a squeeze of lime",
+        "Name one dish people eat with a squeeze of lime"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105842
       ]
     },
     {
@@ -11068,6 +11182,23 @@
       ],
       "races": [
         105826
+      ]
+    },
+    {
+      "canonical": "What's an example of a drink served in a can?",
+      "variants": [
+        "What's an example of a drink served in a can?",
+        "Name an example of a drink served in a can",
+        "Name any drink served in a can",
+        "Name any one drink served in a can",
+        "Name one drink served in a can"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -11238,6 +11369,24 @@
       ],
       "races": [
         105819
+      ]
+    },
+    {
+      "canonical": "What's an example of a famous bridge?",
+      "variants": [
+        "What's an example of a famous bridge?",
+        "Name an example of a famous bridge",
+        "Name any famous bridge",
+        "Name any one famous bridge",
+        "Name one famous bridge"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum",
+        "userscript"
+      ],
+      "races": [
+        105842
       ]
     },
     {
@@ -13478,6 +13627,23 @@
       ]
     },
     {
+      "canonical": "What's an example of a food people eat with a fork?",
+      "variants": [
+        "What's an example of a food people eat with a fork?",
+        "Name an example of a food people eat with a fork",
+        "Name any food people eat with a fork",
+        "Name any one food people eat with a fork",
+        "Name one food people eat with a fork"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105842
+      ]
+    },
+    {
       "canonical": "What's an example of a food people eat with a spoon?",
       "variants": [
         "What's an example of a food people eat with a spoon?",
@@ -13730,6 +13896,23 @@
       ],
       "races": [
         105821
+      ]
+    },
+    {
+      "canonical": "What's an example of a food people serve in a cup?",
+      "variants": [
+        "What's an example of a food people serve in a cup?",
+        "Name an example of a food people serve in a cup",
+        "Name any food people serve in a cup",
+        "Name any one food people serve in a cup",
+        "Name one food people serve in a cup"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -14293,6 +14476,24 @@
       ],
       "races": [
         105835
+      ]
+    },
+    {
+      "canonical": "What's an example of a food you dip in sauce?",
+      "variants": [
+        "What's an example of a food you dip in sauce?",
+        "Name an example of a food you dip in sauce",
+        "Name any food you dip in sauce",
+        "Name any one food you dip in sauce",
+        "Name one food you dip in sauce"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105782,
+        105842
       ]
     },
     {
@@ -15676,6 +15877,23 @@
       ],
       "races": [
         105809
+      ]
+    },
+    {
+      "canonical": "What's an example of a herb used in French cooking?",
+      "variants": [
+        "What's an example of a herb used in French cooking?",
+        "Name an example of a herb used in French cooking",
+        "Name any herb used in French cooking",
+        "Name any one herb used in French cooking",
+        "Name one herb used in French cooking"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105842
       ]
     },
     {
@@ -21222,6 +21440,24 @@
       ]
     },
     {
+      "canonical": "What's an example of a seed people eat?",
+      "variants": [
+        "What's an example of a seed people eat?",
+        "Name an example of a seed people eat",
+        "Name any one seed people eat",
+        "Name any seed people eat",
+        "Name one seed people eat"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
+      ]
+    },
+    {
       "canonical": "What's an example of a service you can get at a hair salon?",
       "variants": [
         "What's an example of a service you can get at a hair salon?",
@@ -21852,6 +22088,24 @@
       ],
       "races": [
         105816
+      ]
+    },
+    {
+      "canonical": "What's an example of a solo artist who left a band?",
+      "variants": [
+        "What's an example of a solo artist who left a band?",
+        "Name an example of a solo artist who left a band",
+        "Name any one solo artist who left a band",
+        "Name any solo artist who left a band",
+        "Name one solo artist who left a band"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105782,
+        105842
       ]
     },
     {
@@ -23497,6 +23751,24 @@
       ],
       "races": [
         105810
+      ]
+    },
+    {
+      "canonical": "What's an example of a subgenre of rock or metal?",
+      "variants": [
+        "What's an example of a subgenre of rock or metal?",
+        "Name an example of a subgenre of rock or metal",
+        "Name any one subgenre of rock or metal",
+        "Name any subgenre of rock or metal",
+        "Name one subgenre of rock or metal"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum",
+        "userscript"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -26688,6 +26960,24 @@
       ]
     },
     {
+      "canonical": "What's an example of an animal that has a double letter in its name?",
+      "variants": [
+        "What's an example of an animal that has a double letter in its name?",
+        "Name an example of an animal that has a double letter in its name",
+        "Name any animal that has a double letter in its name",
+        "Name any one animal that has a double letter in its name",
+        "Name one animal that has a double letter in its name"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
+      ]
+    },
+    {
       "canonical": "What's an example of an animal that has a four-letter name?",
       "variants": [
         "What's an example of an animal that has a four-letter name?",
@@ -27537,6 +27827,24 @@
       ],
       "races": [
         105782
+      ]
+    },
+    {
+      "canonical": "What's an example of an animal with a double letter in its name?",
+      "variants": [
+        "What's an example of an animal with a double letter in its name?",
+        "Name an example of an animal with a double letter in its name",
+        "Name any animal with a double letter in its name",
+        "Name any one animal with a double letter in its name",
+        "Name one animal with a double letter in its name"
+      ],
+      "count": 5,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
       ]
     },
     {
@@ -29100,38 +29408,6 @@
       ]
     },
     {
-      "canonical": "Name one animated movie",
-      "variants": [
-        "Name one animated movie",
-        "Name any animated film",
-        "Name any one animated film",
-        "Name any one animated movie"
-      ],
-      "count": 4,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
-      ]
-    },
-    {
-      "canonical": "Name one solo artist who left a band",
-      "variants": [
-        "Name one solo artist who left a band",
-        "Name an example of a solo artist who left a band",
-        "Name any one solo artist who left a band",
-        "Name any solo artist who left a band"
-      ],
-      "count": 4,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105782
-      ]
-    },
-    {
       "canonical": "What's an example of a CEO?",
       "variants": [
         "What's an example of a CEO?",
@@ -29755,22 +30031,6 @@
       ],
       "races": [
         105805
-      ]
-    },
-    {
-      "canonical": "What's an example of a food you dip in sauce?",
-      "variants": [
-        "What's an example of a food you dip in sauce?",
-        "Name an example of a food you dip in sauce",
-        "Name any food you dip in sauce",
-        "Name one food you dip in sauce"
-      ],
-      "count": 4,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105782
       ]
     },
     {
@@ -30703,6 +30963,22 @@
       ],
       "races": [
         105826
+      ]
+    },
+    {
+      "canonical": "What's an example of a shape?",
+      "variants": [
+        "What's an example of a shape?",
+        "Name an example of a shape",
+        "Name any shape",
+        "Name one shape"
+      ],
+      "count": 4,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105842
       ]
     },
     {
@@ -34655,6 +34931,23 @@
       ]
     },
     {
+      "canonical": "What's something people duck under?",
+      "variants": [
+        "What's something people duck under?",
+        "Name a thing people duck under",
+        "Name one thing people duck under",
+        "What's one thing people duck under?"
+      ],
+      "count": 4,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
+      ]
+    },
+    {
       "canonical": "What's something people fasten to a backpack?",
       "variants": [
         "What's something people fasten to a backpack?",
@@ -37678,6 +37971,23 @@
       ]
     },
     {
+      "canonical": "What's something people use to add crunch to food?",
+      "variants": [
+        "What's something people use to add crunch to food?",
+        "Name a thing people use to add crunch to food",
+        "Name one thing people use to add crunch to food",
+        "What's one thing people use to add crunch to food?"
+      ],
+      "count": 4,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
+      ]
+    },
+    {
       "canonical": "What's something people use to block an opening?",
       "variants": [
         "What's something people use to block an opening?",
@@ -38544,6 +38854,23 @@
       ],
       "races": [
         105791
+      ]
+    },
+    {
+      "canonical": "What's something that brings bad luck?",
+      "variants": [
+        "What's something that brings bad luck?",
+        "Name a thing that brings bad luck",
+        "Name one thing that brings bad luck",
+        "What's one thing that brings bad luck?"
+      ],
+      "count": 4,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105783,
+        105843
       ]
     },
     {
@@ -41200,6 +41527,22 @@
       ]
     },
     {
+      "canonical": "What's something you drink out of?",
+      "variants": [
+        "What's something you drink out of?",
+        "Name a thing you drink out of",
+        "Name one thing you drink out of",
+        "What's one thing you drink out of?"
+      ],
+      "count": 4,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105842
+      ]
+    },
+    {
       "canonical": "What's something you eat for breakfast?",
       "variants": [
         "What's something you eat for breakfast?",
@@ -42220,21 +42563,6 @@
       ]
     },
     {
-      "canonical": "Name one dish made with beef",
-      "variants": [
-        "Name one dish made with beef",
-        "Name an example of a dish made with beef",
-        "Name any one dish made with beef"
-      ],
-      "count": 3,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
-      ]
-    },
-    {
       "canonical": "Name one kind of aircraft",
       "variants": [
         "Name one kind of aircraft",
@@ -42563,6 +42891,22 @@
       ],
       "races": [
         105825
+      ]
+    },
+    {
+      "canonical": "Name one kind of guitar",
+      "variants": [
+        "Name one kind of guitar",
+        "Name any kind of guitar",
+        "Name any one kind of guitar"
+      ],
+      "count": 3,
+      "sources": [
+        "krillocity-lineup-enum",
+        "userscript"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -43109,6 +43453,21 @@
       "races": [
         105776,
         105835
+      ]
+    },
+    {
+      "canonical": "Name one part of a ship",
+      "variants": [
+        "Name one part of a ship",
+        "Name any one part of a ship",
+        "Name any part of a ship"
+      ],
+      "count": 3,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -43696,6 +44055,21 @@
       ],
       "races": [
         105825
+      ]
+    },
+    {
+      "canonical": "Name one type of guitar",
+      "variants": [
+        "Name one type of guitar",
+        "Name any one type of guitar",
+        "Name any type of guitar"
+      ],
+      "count": 3,
+      "sources": [
+        "krillocity-lineup-enum"
+      ],
+      "races": [
+        105843
       ]
     },
     {
@@ -45041,50 +45415,6 @@
       ]
     },
     {
-      "canonical": "What's one thing people duck under?",
-      "variants": [
-        "What's one thing people duck under?",
-        "Name a thing people duck under",
-        "Name one thing people duck under"
-      ],
-      "count": 3,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
-      ]
-    },
-    {
-      "canonical": "What's something people use to add crunch to food?",
-      "variants": [
-        "What's something people use to add crunch to food?",
-        "Name a thing people use to add crunch to food",
-        "Name one thing people use to add crunch to food"
-      ],
-      "count": 3,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
-      ]
-    },
-    {
-      "canonical": "Name any one animal that has a double letter in its name",
-      "variants": [
-        "Name any one animal that has a double letter in its name",
-        "Name any animal that has a double letter in its name"
-      ],
-      "count": 2,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
-      ]
-    },
-    {
       "canonical": "Name one color",
       "variants": [
         "Name one color",
@@ -45096,20 +45426,6 @@
       ],
       "races": [
         105787
-      ]
-    },
-    {
-      "canonical": "Name one seed people eat",
-      "variants": [
-        "Name one seed people eat",
-        "Name any one seed people eat"
-      ],
-      "count": 2,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
       ]
     },
     {
@@ -45742,44 +46058,6 @@
       ],
       "races": [
         105820
-      ]
-    },
-    {
-      "canonical": "What's something that brings bad luck?",
-      "variants": [
-        "What's something that brings bad luck?",
-        "Name one thing that brings bad luck"
-      ],
-      "count": 2,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
-      ]
-    },
-    {
-      "canonical": "Name an example of a famous bridge",
-      "variants": [
-        "Name an example of a famous bridge"
-      ],
-      "count": 1,
-      "sources": [
-        "userscript"
-      ],
-      "races": []
-    },
-    {
-      "canonical": "Name one animal with a double letter in its name",
-      "variants": [
-        "Name one animal with a double letter in its name"
-      ],
-      "count": 1,
-      "sources": [
-        "krillocity-lineup-enum"
-      ],
-      "races": [
-        105783
       ]
     },
     {

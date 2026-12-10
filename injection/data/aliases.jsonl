@@ -215,6 +215,15 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in Texas?", "variant": "Name one city in Texas", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in Texas?", "variant": "Name one city located in Texas", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in Texas?", "variant": "What's an example of a city in Texas?", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name an example of a city in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name an example of a city located in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name any city in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name any city located in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name any one city in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name any one city located in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name one city in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "Name one city located in the United States", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a city located in the United States?", "variant": "What's an example of a city in the United States?", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a comedy movie?", "variant": "Name an example of a comedy film", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a comedy movie?", "variant": "Name an example of a comedy movie", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a comedy movie?", "variant": "Name any comedy film", "applied_to_matching": false, "source": "harvest"}
@@ -1052,6 +1061,15 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie character?", "variant": "Name one animated film character", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie character?", "variant": "Name one animated movie character", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie character?", "variant": "What's an example of an animated film character?", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name an example of an animated film", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name an example of an animated movie", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name any animated film", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name any animated movie", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name any one animated film", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name any one animated movie", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name one animated film", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "Name one animated movie", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animated movie?", "variant": "What's an example of an animated film?", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an island located in Oceania?", "variant": "Name an example of an island in Oceania", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an island located in Oceania?", "variant": "Name an example of an island located in Oceania", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an island located in Oceania?", "variant": "Name any island in Oceania", "applied_to_matching": false, "source": "harvest"}
@@ -1549,6 +1567,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a Pokémon trainer or gym leader?", "variant": "Name any Pokémon trainer or gym leader", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a Pokémon trainer or gym leader?", "variant": "Name any one Pokémon trainer or gym leader", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a Pokémon trainer or gym leader?", "variant": "Name one Pokémon trainer or gym leader", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a Samsung product?", "variant": "Name an example of a Samsung product", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a Samsung product?", "variant": "Name any Samsung product", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a Samsung product?", "variant": "Name any one Samsung product", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a Samsung product?", "variant": "Name one Samsung product", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a Saturday morning cartoon?", "variant": "Name an example of a Saturday morning cartoon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a Saturday morning cartoon?", "variant": "Name any Saturday morning cartoon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a Saturday morning cartoon?", "variant": "Name any one Saturday morning cartoon", "applied_to_matching": false, "source": "harvest"}
@@ -2345,6 +2367,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element lighter than iron?", "variant": "Name any chemical element lighter than iron", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element lighter than iron?", "variant": "Name any one chemical element lighter than iron", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element lighter than iron?", "variant": "Name one chemical element lighter than iron", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element not ending in -ium?", "variant": "Name an example of a chemical element not ending in -ium", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element not ending in -ium?", "variant": "Name any chemical element not ending in -ium", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element not ending in -ium?", "variant": "Name any one chemical element not ending in -ium", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element not ending in -ium?", "variant": "Name one chemical element not ending in -ium", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element?", "variant": "Name an example of a chemical element", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element?", "variant": "Name any chemical element", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a chemical element?", "variant": "Name any one chemical element", "applied_to_matching": false, "source": "harvest"}
@@ -3057,6 +3083,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beans?", "variant": "Name any dish made with beans", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beans?", "variant": "Name any one dish made with beans", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beans?", "variant": "Name one dish made with beans", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beef?", "variant": "Name an example of a dish made with beef", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beef?", "variant": "Name any dish made with beef", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beef?", "variant": "Name any one dish made with beef", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with beef?", "variant": "Name one dish made with beef", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with cheese?", "variant": "Name an example of a dish made with cheese", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with cheese?", "variant": "Name any dish made with cheese", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with cheese?", "variant": "Name any one dish made with cheese", "applied_to_matching": false, "source": "harvest"}
@@ -3089,6 +3119,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with rice?", "variant": "Name any dish made with rice", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with rice?", "variant": "Name any one dish made with rice", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish made with rice?", "variant": "Name one dish made with rice", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people eat with a squeeze of lime?", "variant": "Name an example of a dish people eat with a squeeze of lime", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people eat with a squeeze of lime?", "variant": "Name any dish people eat with a squeeze of lime", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people eat with a squeeze of lime?", "variant": "Name any one dish people eat with a squeeze of lime", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people eat with a squeeze of lime?", "variant": "Name one dish people eat with a squeeze of lime", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people make in a slow cooker?", "variant": "Name an example of a dish people make in a slow cooker", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people make in a slow cooker?", "variant": "Name any dish people make in a slow cooker", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a dish people make in a slow cooker?", "variant": "Name any one dish people make in a slow cooker", "applied_to_matching": false, "source": "harvest"}
@@ -3125,6 +3159,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink people serve with a straw?", "variant": "Name any drink people serve with a straw", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink people serve with a straw?", "variant": "Name any one drink people serve with a straw", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink people serve with a straw?", "variant": "Name one drink people serve with a straw", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink served in a can?", "variant": "Name an example of a drink served in a can", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink served in a can?", "variant": "Name any drink served in a can", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink served in a can?", "variant": "Name any one drink served in a can", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink served in a can?", "variant": "Name one drink served in a can", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink that has two words?", "variant": "Name an example of a drink that has two words", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink that has two words?", "variant": "Name any drink that has two words", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a drink that has two words?", "variant": "Name any one drink that has two words", "applied_to_matching": false, "source": "harvest"}
@@ -3165,6 +3203,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous beach?", "variant": "Name any famous beach", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous beach?", "variant": "Name any one famous beach", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous beach?", "variant": "Name one famous beach", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous bridge?", "variant": "Name an example of a famous bridge", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous bridge?", "variant": "Name any famous bridge", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous bridge?", "variant": "Name any one famous bridge", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous bridge?", "variant": "Name one famous bridge", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous classical composer?", "variant": "Name an example of a famous classical composer", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous classical composer?", "variant": "Name any famous classical composer", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a famous classical composer?", "variant": "Name any one famous classical composer", "applied_to_matching": false, "source": "harvest"}
@@ -3689,6 +3731,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat at room temperature?", "variant": "Name any food people eat at room temperature", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat at room temperature?", "variant": "Name any one food people eat at room temperature", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat at room temperature?", "variant": "Name one food people eat at room temperature", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a fork?", "variant": "Name an example of a food people eat with a fork", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a fork?", "variant": "Name any food people eat with a fork", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a fork?", "variant": "Name any one food people eat with a fork", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a fork?", "variant": "Name one food people eat with a fork", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a spoon?", "variant": "Name an example of a food people eat with a spoon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a spoon?", "variant": "Name any food people eat with a spoon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people eat with a spoon?", "variant": "Name any one food people eat with a spoon", "applied_to_matching": false, "source": "harvest"}
@@ -3749,6 +3795,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people roast?", "variant": "Name any food people roast", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people roast?", "variant": "Name any one food people roast", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people roast?", "variant": "Name one food people roast", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve in a cup?", "variant": "Name an example of a food people serve in a cup", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve in a cup?", "variant": "Name any food people serve in a cup", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve in a cup?", "variant": "Name any one food people serve in a cup", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve in a cup?", "variant": "Name one food people serve in a cup", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve on a platter?", "variant": "Name an example of a food people serve on a platter", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve on a platter?", "variant": "Name any food people serve on a platter", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food people serve on a platter?", "variant": "Name any one food people serve on a platter", "applied_to_matching": false, "source": "harvest"}
@@ -3881,6 +3931,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you can flavor with lemon?", "variant": "Name any food you can flavor with lemon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you can flavor with lemon?", "variant": "Name any one food you can flavor with lemon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you can flavor with lemon?", "variant": "Name one food you can flavor with lemon", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name an example of a food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name any food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name any one food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name one food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you eat at a barbecue?", "variant": "Name an example of a food you eat at a barbecue", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you eat at a barbecue?", "variant": "Name any food you eat at a barbecue", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you eat at a barbecue?", "variant": "Name any one food you eat at a barbecue", "applied_to_matching": false, "source": "harvest"}
@@ -4205,6 +4259,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb or spice?", "variant": "Name any herb or spice", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb or spice?", "variant": "Name any one herb or spice", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb or spice?", "variant": "Name one herb or spice", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in French cooking?", "variant": "Name an example of a herb used in French cooking", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in French cooking?", "variant": "Name any herb used in French cooking", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in French cooking?", "variant": "Name any one herb used in French cooking", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in French cooking?", "variant": "Name one herb used in French cooking", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in tea?", "variant": "Name an example of a herb used in tea", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in tea?", "variant": "Name any herb used in tea", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a herb used in tea?", "variant": "Name any one herb used in tea", "applied_to_matching": false, "source": "harvest"}
@@ -5505,6 +5563,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a seabird or wading bird?", "variant": "Name any one seabird or wading bird", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a seabird or wading bird?", "variant": "Name any seabird or wading bird", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a seabird or wading bird?", "variant": "Name one seabird or wading bird", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a seed people eat?", "variant": "Name an example of a seed people eat", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a seed people eat?", "variant": "Name any one seed people eat", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a seed people eat?", "variant": "Name any seed people eat", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a seed people eat?", "variant": "Name one seed people eat", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a service you can get at a hair salon?", "variant": "Name an example of a service you can get at a hair salon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a service you can get at a hair salon?", "variant": "Name any one service you can get at a hair salon", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a service you can get at a hair salon?", "variant": "Name any service you can get at a hair salon", "applied_to_matching": false, "source": "harvest"}
@@ -5653,6 +5715,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a soda with caffeine?", "variant": "Name any one soda with caffeine", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a soda with caffeine?", "variant": "Name any soda with caffeine", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a soda with caffeine?", "variant": "Name one soda with caffeine", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo artist who left a band?", "variant": "Name an example of a solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo artist who left a band?", "variant": "Name any one solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo artist who left a band?", "variant": "Name any solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo artist who left a band?", "variant": "Name one solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo sport?", "variant": "Name an example of a solo sport", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo sport?", "variant": "Name any one solo sport", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a solo sport?", "variant": "Name any solo sport", "applied_to_matching": false, "source": "harvest"}
@@ -6037,6 +6103,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a style or cut of jeans?", "variant": "Name any one style or cut of jeans", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a style or cut of jeans?", "variant": "Name any style or cut of jeans", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a style or cut of jeans?", "variant": "Name one style or cut of jeans", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a subgenre of rock or metal?", "variant": "Name an example of a subgenre of rock or metal", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a subgenre of rock or metal?", "variant": "Name any one subgenre of rock or metal", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a subgenre of rock or metal?", "variant": "Name any subgenre of rock or metal", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a subgenre of rock or metal?", "variant": "Name one subgenre of rock or metal", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a sunglasses brand?", "variant": "Name an example of a sunglasses brand", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a sunglasses brand?", "variant": "Name any one sunglasses brand", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a sunglasses brand?", "variant": "Name any sunglasses brand", "applied_to_matching": false, "source": "harvest"}
@@ -6785,6 +6855,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a color in its name?", "variant": "Name any animal that has a color in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a color in its name?", "variant": "Name any one animal that has a color in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a color in its name?", "variant": "Name one animal that has a color in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a double letter in its name?", "variant": "Name an example of an animal that has a double letter in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a double letter in its name?", "variant": "Name any animal that has a double letter in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a double letter in its name?", "variant": "Name any one animal that has a double letter in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a double letter in its name?", "variant": "Name one animal that has a double letter in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a four-letter name?", "variant": "Name an example of an animal that has a four-letter name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a four-letter name?", "variant": "Name any animal that has a four-letter name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal that has a four-letter name?", "variant": "Name any one animal that has a four-letter name", "applied_to_matching": false, "source": "harvest"}
@@ -6985,6 +7059,10 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a color in its name?", "variant": "Name any animal with a color in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a color in its name?", "variant": "Name any one animal with a color in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a color in its name?", "variant": "Name one animal with a color in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a double letter in its name?", "variant": "Name an example of an animal with a double letter in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a double letter in its name?", "variant": "Name any animal with a double letter in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a double letter in its name?", "variant": "Name any one animal with a double letter in its name", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a double letter in its name?", "variant": "Name one animal with a double letter in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a four-letter name?", "variant": "Name an example of an animal with a four-letter name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a four-letter name?", "variant": "Name any animal with a four-letter name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal with a four-letter name?", "variant": "Name any one animal with a four-letter name", "applied_to_matching": false, "source": "harvest"}
@@ -7349,12 +7427,6 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an upper-body gym exercise?", "variant": "Name any one upper-body gym exercise", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an upper-body gym exercise?", "variant": "Name any upper-body gym exercise", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an upper-body gym exercise?", "variant": "Name one upper-body gym exercise", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one animated movie", "variant": "Name any animated film", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one animated movie", "variant": "Name any one animated film", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one animated movie", "variant": "Name any one animated movie", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one solo artist who left a band", "variant": "Name an example of a solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one solo artist who left a band", "variant": "Name any one solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one solo artist who left a band", "variant": "Name any solo artist who left a band", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a CEO?", "variant": "Name an example of a CEO", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a CEO?", "variant": "Name any CEO", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a CEO?", "variant": "Name one CEO", "applied_to_matching": false, "source": "harvest"}
@@ -7472,9 +7544,6 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a font?", "variant": "Name an example of a font", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a font?", "variant": "Name any font", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a font?", "variant": "Name one font", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name an example of a food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name any food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's an example of a food you dip in sauce?", "variant": "Name one food you dip in sauce", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a footballer?", "variant": "Name an example of a footballer", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a footballer?", "variant": "Name any footballer", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a footballer?", "variant": "Name one footballer", "applied_to_matching": false, "source": "harvest"}
@@ -7649,6 +7718,9 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a seafood?", "variant": "Name an example of a seafood", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a seafood?", "variant": "Name any seafood", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a seafood?", "variant": "Name one seafood", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a shape?", "variant": "Name an example of a shape", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a shape?", "variant": "Name any shape", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's an example of a shape?", "variant": "Name one shape", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a shark?", "variant": "Name an example of a shark", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a shark?", "variant": "Name any shark", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a shark?", "variant": "Name one shark", "applied_to_matching": false, "source": "harvest"}
@@ -8384,6 +8456,9 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's something people dry with a towel?", "variant": "Name a thing people dry with a towel", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people dry with a towel?", "variant": "Name one thing people dry with a towel", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people dry with a towel?", "variant": "What's one thing people dry with a towel?", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something people duck under?", "variant": "Name a thing people duck under", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something people duck under?", "variant": "Name one thing people duck under", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something people duck under?", "variant": "What's one thing people duck under?", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people fasten to a backpack?", "variant": "Name a thing people fasten to a backpack", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people fasten to a backpack?", "variant": "Name one thing people fasten to a backpack", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people fasten to a backpack?", "variant": "What's one thing people fasten to a backpack?", "applied_to_matching": false, "source": "harvest"}
@@ -8948,6 +9023,9 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's something people use both hands to do?", "variant": "Name a thing people use both hands to do", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people use both hands to do?", "variant": "Name one thing people use both hands to do", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people use both hands to do?", "variant": "What's one thing people use both hands to do?", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something people use to add crunch to food?", "variant": "Name a thing people use to add crunch to food", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something people use to add crunch to food?", "variant": "Name one thing people use to add crunch to food", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something people use to add crunch to food?", "variant": "What's one thing people use to add crunch to food?", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people use to block an opening?", "variant": "Name a thing people use to block an opening", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people use to block an opening?", "variant": "Name one thing people use to block an opening", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something people use to block an opening?", "variant": "What's one thing people use to block an opening?", "applied_to_matching": false, "source": "harvest"}
@@ -9110,6 +9188,9 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's something that bounces?", "variant": "Name a thing that bounces", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something that bounces?", "variant": "Name one thing that bounces", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something that bounces?", "variant": "What's one thing that bounces?", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something that brings bad luck?", "variant": "Name a thing that brings bad luck", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something that brings bad luck?", "variant": "Name one thing that brings bad luck", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something that brings bad luck?", "variant": "What's one thing that brings bad luck?", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something that burns?", "variant": "Name a thing that burns", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something that burns?", "variant": "Name one thing that burns", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something that burns?", "variant": "What's one thing that burns?", "applied_to_matching": false, "source": "harvest"}
@@ -9605,6 +9686,9 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's something you do at a party?", "variant": "Name a thing you do at a party", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something you do at a party?", "variant": "Name one thing you do at a party", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something you do at a party?", "variant": "What's one thing you do at a party?", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something you drink out of?", "variant": "Name a thing you drink out of", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something you drink out of?", "variant": "Name one thing you drink out of", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "What's something you drink out of?", "variant": "What's one thing you drink out of?", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something you eat for breakfast?", "variant": "Name a thing you eat for breakfast", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something you eat for breakfast?", "variant": "Name one thing you eat for breakfast", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's something you eat for breakfast?", "variant": "What's one thing you eat for breakfast?", "applied_to_matching": false, "source": "harvest"}
@@ -9791,8 +9875,6 @@
 {"kind": "krillocity-paraphrase", "canonical": "Name one color that has two syllables", "variant": "Name any one color that has two syllables", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one color with two syllables", "variant": "Name any color with two syllables", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one color with two syllables", "variant": "Name any one color with two syllables", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one dish made with beef", "variant": "Name an example of a dish made with beef", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one dish made with beef", "variant": "Name any one dish made with beef", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of aircraft", "variant": "Name any kind of aircraft", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of aircraft", "variant": "Name any one kind of aircraft", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of bag", "variant": "Name any kind of bag", "applied_to_matching": false, "source": "harvest"}
@@ -9837,6 +9919,8 @@
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of fish or seafood dish", "variant": "Name any one kind of fish or seafood dish", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of graph or chart", "variant": "Name any kind of graph or chart", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of graph or chart", "variant": "Name any one kind of graph or chart", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "Name one kind of guitar", "variant": "Name any kind of guitar", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "Name one kind of guitar", "variant": "Name any one kind of guitar", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of gun", "variant": "Name any kind of gun", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of gun", "variant": "Name any one kind of gun", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one kind of hat", "variant": "Name any kind of hat", "applied_to_matching": false, "source": "harvest"}
@@ -9909,6 +9993,8 @@
 {"kind": "krillocity-paraphrase", "canonical": "Name one part of a fruit", "variant": "Name any part of a fruit", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one part of a house's exterior", "variant": "Name any one part of a house's exterior", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one part of a house's exterior", "variant": "Name any part of a house's exterior", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "Name one part of a ship", "variant": "Name any one part of a ship", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "Name one part of a ship", "variant": "Name any part of a ship", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one part of a shirt", "variant": "Name any one part of a shirt", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one part of a shirt", "variant": "Name any part of a shirt", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one part of a shoe", "variant": "Name any one part of a shoe", "applied_to_matching": false, "source": "harvest"}
@@ -9987,6 +10073,8 @@
 {"kind": "krillocity-paraphrase", "canonical": "Name one type of fish or seafood dish", "variant": "Name any type of fish or seafood dish", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one type of graph or chart", "variant": "Name any one type of graph or chart", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one type of graph or chart", "variant": "Name any type of graph or chart", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "Name one type of guitar", "variant": "Name any one type of guitar", "applied_to_matching": false, "source": "harvest"}
+{"kind": "krillocity-paraphrase", "canonical": "Name one type of guitar", "variant": "Name any type of guitar", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one type of gun", "variant": "Name any one type of gun", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one type of gun", "variant": "Name any type of gun", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one type of hat", "variant": "Name any one type of hat", "applied_to_matching": false, "source": "harvest"}
@@ -10165,13 +10253,7 @@
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of a word with a silent letter?", "variant": "Name any word with a silent letter", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal's home?", "variant": "Name an example of an animal's home", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "What's an example of an animal's home?", "variant": "Name any animal's home", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's one thing people duck under?", "variant": "Name a thing people duck under", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's one thing people duck under?", "variant": "Name one thing people duck under", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's something people use to add crunch to food?", "variant": "Name a thing people use to add crunch to food", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's something people use to add crunch to food?", "variant": "Name one thing people use to add crunch to food", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name any one animal that has a double letter in its name", "variant": "Name any animal that has a double letter in its name", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one color", "variant": "Name any color", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "Name one seed people eat", "variant": "Name any one seed people eat", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one word borrowed from French", "variant": "Name any one word borrowed from French", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one word borrowed from Italian", "variant": "Name any one word borrowed from Italian", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one word borrowed from Japanese", "variant": "Name any one word borrowed from Japanese", "applied_to_matching": false, "source": "harvest"}
@@ -10217,4 +10299,3 @@
 {"kind": "krillocity-paraphrase", "canonical": "Name one word with a Q in it", "variant": "Name any one word with a Q in it", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one word with a double letter", "variant": "Name any one word with a double letter", "applied_to_matching": false, "source": "harvest"}
 {"kind": "krillocity-paraphrase", "canonical": "Name one word with a silent letter", "variant": "Name any one word with a silent letter", "applied_to_matching": false, "source": "harvest"}
-{"kind": "krillocity-paraphrase", "canonical": "What's something that brings bad luck?", "variant": "Name one thing that brings bad luck", "applied_to_matching": false, "source": "harvest"}

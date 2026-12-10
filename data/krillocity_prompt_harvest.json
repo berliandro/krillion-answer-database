@@ -1,22 +1,22 @@
 {
-  "started": "2026-11-28T23:56:58.039Z",
+  "started": "2026-12-04T08:33:34.117Z",
   "maxRoom": 1000,
-  "race": 106238,
-  "roomOk": 581,
-  "room425": 419,
+  "race": 107953,
+  "roomOk": 362,
+  "room425": 638,
   "roomFail": 0,
-  "promptLines": 4067,
+  "promptLines": 2534,
   "newPrompts": 0,
   "promptsBefore": 13067,
   "passes": [
     {
       "pass": 0,
-      "ok": 581,
-      "throttled": 419,
+      "ok": 362,
+      "throttled": 638,
       "fail": 0,
       "uniquePrompts": 13067
     }
   ],
   "promptsAfter": 13067,
-  "finished": "2026-11-28T23:57:18.681Z"
+  "finished": "2026-12-04T08:33:54.827Z"
 }

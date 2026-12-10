@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:20:33.308121+00:00",
+  "generated_at": "2026-12-10T13:18:21.941538+00:00",
   "schema_version": 1,
   "policy": {
     "near_duplicate_banks": "one entry per exact bank question; no answers merged",
@@ -13,9 +13,9 @@
   "source": {
     "prompts_file": "data/krillocity_prompts.jsonl",
     "groups_file": "data/krillocity_prompt_groups.json",
-    "groups_status": "exact_unique 12972 != 13067",
-    "groups_used": false,
-    "groups_regenerated_in_memory": true,
+    "groups_status": "reused group file (1 canonicals recomputed)",
+    "groups_used": true,
+    "groups_regenerated_in_memory": false,
     "bank_db": "data/krillion_search.db",
     "bank_table": "search_answers",
     "bank_column": "question",
@@ -28,17 +28,17 @@
   "counts": {
     "prompt_lines": 13070,
     "exact_unique_prompts": 13067,
-    "bank_questions_in_db": 6154,
+    "bank_questions_in_db": 6199,
     "clusters": 2766,
     "multi_variant_clusters": 2731,
     "variants_observed": 13067,
-    "exact_bank_variants": 3616,
-    "entries_with_bank": 3616,
+    "exact_bank_variants": 3661,
+    "entries_with_bank": 3661,
     "variants_emitted": 13067,
-    "near_duplicate_clusters": 1071,
-    "entries_without_bank": 240,
-    "emitted_entries": 3856,
-    "distinct_bank_questions_used": 3616
+    "near_duplicate_clusters": 1089,
+    "entries_without_bank": 232,
+    "emitted_entries": 3893,
+    "distinct_bank_questions_used": 3661
   },
   "groups": [
     {
@@ -1191,13 +1191,6 @@
           "log_only": true
         },
         {
-          "text": "Name any one car manufacturer",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8732,
-          "log_only": true
-        },
-        {
           "text": "Name one car brand",
           "exact_bank": false,
           "bank_question": null,
@@ -1239,6 +1232,24 @@
       ],
       "bank_questions": [
         "Name any car manufacturer"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 13,
+      "cluster_size": 10,
+      "canonical": "What's an example of a car manufacturer?",
+      "variants": [
+        {
+          "text": "Name any one car manufacturer",
+          "exact_bank": true,
+          "bank_question": "Name any one car manufacturer",
+          "score": 0.8732,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one car manufacturer"
       ],
       "constraint_signature": []
     },
@@ -1413,13 +1424,6 @@
           "log_only": true
         },
         {
-          "text": "Name any one city in Asia with over 1 million people within city limits",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9261,
-          "log_only": true
-        },
-        {
           "text": "Name any one city located in Asia with over 1 million people within city limits",
           "exact_bank": false,
           "bank_question": null,
@@ -1443,6 +1447,32 @@
       ],
       "bank_questions": [
         "Name any city located in Asia with over 1 million people within city limits"
+      ],
+      "constraint_signature": [
+        [
+          "num",
+          "1"
+        ],
+        [
+          "with"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 15,
+      "cluster_size": 10,
+      "canonical": "What's an example of a city located in Asia with over 1 million people within city limits?",
+      "variants": [
+        {
+          "text": "Name any one city in Asia with over 1 million people within city limits",
+          "exact_bank": true,
+          "bank_question": "Name any one city in Asia with over 1 million people within city limits",
+          "score": 0.9261,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one city in Asia with over 1 million people within city limits"
       ],
       "constraint_signature": [
         [
@@ -2778,10 +2808,10 @@
       "canonical": "What's an example of a country located in the Southern Hemisphere?",
       "variants": [
         {
-          "text": "Name one country located in the Southern Hemisphere",
+          "text": "Name any country in the Southern Hemisphere",
           "exact_bank": true,
-          "bank_question": "Name one country located in the Southern Hemisphere",
-          "score": 0.9314,
+          "bank_question": "Name any country in the Southern Hemisphere",
+          "score": 0.9024,
           "log_only": false
         },
         {
@@ -2803,13 +2833,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 0.974,
-          "log_only": true
-        },
-        {
-          "text": "Name any country in the Southern Hemisphere",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9024,
           "log_only": true
         },
         {
@@ -2839,6 +2862,24 @@
           "bank_question": null,
           "score": 0.9024,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name any country in the Southern Hemisphere"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 31,
+      "cluster_size": 10,
+      "canonical": "What's an example of a country located in the Southern Hemisphere?",
+      "variants": [
+        {
+          "text": "Name one country located in the Southern Hemisphere",
+          "exact_bank": true,
+          "bank_question": "Name one country located in the Southern Hemisphere",
+          "score": 0.9314,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -6170,13 +6211,6 @@
           "log_only": true
         },
         {
-          "text": "Name any one movie character",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8694,
-          "log_only": true
-        },
-        {
           "text": "Name one film character",
           "exact_bank": false,
           "bank_question": null,
@@ -6200,6 +6234,24 @@
       ],
       "bank_questions": [
         "Name an example of a movie character"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 69,
+      "cluster_size": 10,
+      "canonical": "What's an example of a movie character?",
+      "variants": [
+        {
+          "text": "Name any one movie character",
+          "exact_bank": true,
+          "bank_question": "Name any one movie character",
+          "score": 0.8694,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one movie character"
       ],
       "constraint_signature": []
     },
@@ -6262,13 +6314,6 @@
           "log_only": true
         },
         {
-          "text": "Name any one film directed by a man",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8639,
-          "log_only": true
-        },
-        {
           "text": "Name one film directed by a man",
           "exact_bank": false,
           "bank_question": null,
@@ -6292,6 +6337,24 @@
       ],
       "bank_questions": [
         "Name an example of a movie directed by a man"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 70,
+      "cluster_size": 10,
+      "canonical": "What's an example of a movie directed by a man?",
+      "variants": [
+        {
+          "text": "Name any one film directed by a man",
+          "exact_bank": true,
+          "bank_question": "Name any one film directed by a man",
+          "score": 0.8639,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one film directed by a man"
       ],
       "constraint_signature": []
     },
@@ -6735,10 +6798,10 @@
       "canonical": "What's an example of a movie in the mystery genre?",
       "variants": [
         {
-          "text": "Name any film in the mystery genre",
+          "text": "Name an example of a film in the mystery genre",
           "exact_bank": true,
-          "bank_question": "Name any film in the mystery genre",
-          "score": 0.875,
+          "bank_question": "Name an example of a film in the mystery genre",
+          "score": 0.9323,
           "log_only": false
         },
         {
@@ -6746,13 +6809,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 1.0,
-          "log_only": true
-        },
-        {
-          "text": "Name an example of a film in the mystery genre",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9323,
           "log_only": true
         },
         {
@@ -6796,6 +6852,24 @@
           "bank_question": null,
           "score": 0.9672,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a film in the mystery genre"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 76,
+      "cluster_size": 10,
+      "canonical": "What's an example of a movie in the mystery genre?",
+      "variants": [
+        {
+          "text": "Name any film in the mystery genre",
+          "exact_bank": true,
+          "bank_question": "Name any film in the mystery genre",
+          "score": 0.875,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -9240,18 +9314,11 @@
       "canonical": "What's an example of a romantic movie?",
       "variants": [
         {
-          "text": "Name any romantic movie",
-          "exact_bank": true,
-          "bank_question": "Name any romantic movie",
-          "score": 0.873,
-          "log_only": false
-        },
-        {
           "text": "Name an example of a romantic film",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "Name an example of a romantic film",
           "score": 0.9167,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name an example of a romantic movie",
@@ -9301,6 +9368,24 @@
           "bank_question": null,
           "score": 0.9633,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a romantic film"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 104,
+      "cluster_size": 10,
+      "canonical": "What's an example of a romantic movie?",
+      "variants": [
+        {
+          "text": "Name any romantic movie",
+          "exact_bank": true,
+          "bank_question": "Name any romantic movie",
+          "score": 0.873,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -11827,13 +11912,6 @@
           "log_only": true
         },
         {
-          "text": "Name one actor",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.7841,
-          "log_only": true
-        },
-        {
           "text": "What's an example of an actor?",
           "exact_bank": false,
           "bank_question": null,
@@ -11843,6 +11921,24 @@
       ],
       "bank_questions": [
         "Name any actor"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 132,
+      "cluster_size": 8,
+      "canonical": "What's an example of an actress?",
+      "variants": [
+        {
+          "text": "Name one actor",
+          "exact_bank": true,
+          "bank_question": "Name one actor",
+          "score": 0.7841,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name one actor"
       ],
       "constraint_signature": []
     },
@@ -16761,13 +16857,6 @@
           "log_only": false
         },
         {
-          "text": "What's an example of a Seinfeld character?",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 1.0,
-          "log_only": true
-        },
-        {
           "text": "Name an example of a Seinfeld character",
           "exact_bank": false,
           "bank_question": null,
@@ -16791,6 +16880,24 @@
       ],
       "bank_questions": [
         "Name one Seinfeld character"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 217,
+      "cluster_size": 5,
+      "canonical": "What's an example of a Seinfeld character?",
+      "variants": [
+        {
+          "text": "What's an example of a Seinfeld character?",
+          "exact_bank": true,
+          "bank_question": "What's an example of a Seinfeld character?",
+          "score": 1.0,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "What's an example of a Seinfeld character?"
       ],
       "constraint_signature": []
     },
@@ -24652,6 +24759,13 @@
       "canonical": "What's an example of a card game that has numbers?",
       "variants": [
         {
+          "text": "Name one card game that has numbers",
+          "exact_bank": true,
+          "bank_question": "Name one card game that has numbers",
+          "score": 0.9167,
+          "log_only": false
+        },
+        {
           "text": "What's an example of a card game that has numbers?",
           "exact_bank": false,
           "bank_question": null,
@@ -24678,16 +24792,11 @@
           "bank_question": null,
           "score": 0.9088,
           "log_only": true
-        },
-        {
-          "text": "Name one card game that has numbers",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9167,
-          "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "Name one card game that has numbers"
+      ],
       "constraint_signature": [
         [
           "has"
@@ -26409,13 +26518,6 @@
           "log_only": false
         },
         {
-          "text": "What's an example of a character from Star Wars?",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 1.0,
-          "log_only": true
-        },
-        {
           "text": "Name any character from Star Wars",
           "exact_bank": false,
           "bank_question": null,
@@ -26454,6 +26556,28 @@
       ],
       "bank_questions": [
         "Name any one character from Star Wars"
+      ],
+      "constraint_signature": [
+        [
+          "from"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 400,
+      "cluster_size": 5,
+      "canonical": "What's an example of a character from Star Wars?",
+      "variants": [
+        {
+          "text": "What's an example of a character from Star Wars?",
+          "exact_bank": true,
+          "bank_question": "What's an example of a character from Star Wars?",
+          "score": 1.0,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "What's an example of a character from Star Wars?"
       ],
       "constraint_signature": [
         [
@@ -27166,13 +27290,6 @@
           "log_only": true
         },
         {
-          "text": "Name any chemical element not ending in -ium",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9233,
-          "log_only": true
-        },
-        {
           "text": "Name any one chemical element not ending in -ium",
           "exact_bank": false,
           "bank_question": null,
@@ -27189,6 +27306,28 @@
       ],
       "bank_questions": [
         "Name an example of a chemical element not ending in -ium"
+      ],
+      "constraint_signature": [
+        [
+          "neg"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 414,
+      "cluster_size": 5,
+      "canonical": "What's an example of a chemical element not ending in -ium?",
+      "variants": [
+        {
+          "text": "Name any chemical element not ending in -ium",
+          "exact_bank": true,
+          "bank_question": "Name any chemical element not ending in -ium",
+          "score": 0.9233,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any chemical element not ending in -ium"
       ],
       "constraint_signature": [
         [
@@ -29049,10 +29188,10 @@
       "variants": [
         {
           "text": "What's an example of a city with a famous university?",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "What's an example of a city with a famous university?",
           "score": 1.0,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name an example of a city with a famous university",
@@ -29083,7 +29222,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "What's an example of a city with a famous university?"
+      ],
       "constraint_signature": [
         [
           "with"
@@ -30502,10 +30643,10 @@
       "variants": [
         {
           "text": "What's an example of a common noun with four letters?",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "What's an example of a common noun with four letters?",
           "score": 1.0,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name an example of a common noun with four letters",
@@ -30536,7 +30677,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "What's an example of a common noun with four letters?"
+      ],
       "constraint_signature": [
         [
           "with"
@@ -30698,10 +30841,10 @@
       "canonical": "What's an example of a compound word that has \"house\"?",
       "variants": [
         {
-          "text": "Name any one compound word that has \"house\"",
+          "text": "Name an example of a compound word that has \"house\"",
           "exact_bank": true,
-          "bank_question": "Name any one compound word that has \"house\"",
-          "score": 0.9113,
+          "bank_question": "Name an example of a compound word that has \"house\"",
+          "score": 0.9728,
           "log_only": false
         },
         {
@@ -30709,13 +30852,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 1.0,
-          "log_only": true
-        },
-        {
-          "text": "Name an example of a compound word that has \"house\"",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9728,
           "log_only": true
         },
         {
@@ -30731,6 +30867,32 @@
           "bank_question": null,
           "score": 0.9185,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a compound word that has \"house\""
+      ],
+      "constraint_signature": [
+        [
+          "has"
+        ],
+        [
+          "quote",
+          "house"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 482,
+      "cluster_size": 5,
+      "canonical": "What's an example of a compound word that has \"house\"?",
+      "variants": [
+        {
+          "text": "Name any one compound word that has \"house\"",
+          "exact_bank": true,
+          "bank_question": "Name any one compound word that has \"house\"",
+          "score": 0.9113,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -34365,17 +34527,17 @@
       "canonical": "What's an example of a country with an animal on its flag?",
       "variants": [
         {
+          "text": "Name an example of a country with an animal on its flag",
+          "exact_bank": true,
+          "bank_question": "Name an example of a country with an animal on its flag",
+          "score": 0.9696,
+          "log_only": false
+        },
+        {
           "text": "What's an example of a country with an animal on its flag?",
           "exact_bank": false,
           "bank_question": null,
           "score": 1.0,
-          "log_only": true
-        },
-        {
-          "text": "Name an example of a country with an animal on its flag",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9696,
           "log_only": true
         },
         {
@@ -34400,7 +34562,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "Name an example of a country with an animal on its flag"
+      ],
       "constraint_signature": [
         [
           "with"
@@ -40632,13 +40796,6 @@
           "log_only": true
         },
         {
-          "text": "Name any one famous redhead",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8654,
-          "log_only": true
-        },
-        {
           "text": "Name one famous redhead",
           "exact_bank": false,
           "bank_question": null,
@@ -40648,6 +40805,24 @@
       ],
       "bank_questions": [
         "Name any famous redhead"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 672,
+      "cluster_size": 5,
+      "canonical": "What's an example of a famous redhead?",
+      "variants": [
+        {
+          "text": "Name any one famous redhead",
+          "exact_bank": true,
+          "bank_question": "Name any one famous redhead",
+          "score": 0.8654,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one famous redhead"
       ],
       "constraint_signature": []
     },
@@ -46960,13 +47135,6 @@
           "log_only": false
         },
         {
-          "text": "What's an example of a food that goes with peanut butter?",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 1.0,
-          "log_only": true
-        },
-        {
           "text": "Name an example of a food that goes with peanut butter",
           "exact_bank": false,
           "bank_question": null,
@@ -47005,6 +47173,28 @@
       ],
       "bank_questions": [
         "Name one food that goes with peanut butter"
+      ],
+      "constraint_signature": [
+        [
+          "with"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 793,
+      "cluster_size": 5,
+      "canonical": "What's an example of a food that goes with peanut butter?",
+      "variants": [
+        {
+          "text": "What's an example of a food that goes with peanut butter?",
+          "exact_bank": true,
+          "bank_question": "What's an example of a food that goes with peanut butter?",
+          "score": 1.0,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "What's an example of a food that goes with peanut butter?"
       ],
       "constraint_signature": [
         [
@@ -48541,10 +48731,10 @@
       "canonical": "What's an example of a frozen treat?",
       "variants": [
         {
-          "text": "Name any one frozen treat",
+          "text": "Name an example of a frozen treat",
           "exact_bank": true,
-          "bank_question": "Name any one frozen treat",
-          "score": 0.8583,
+          "bank_question": "Name an example of a frozen treat",
+          "score": 0.9559,
           "log_only": false
         },
         {
@@ -48552,13 +48742,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 1.0,
-          "log_only": true
-        },
-        {
-          "text": "Name an example of a frozen treat",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9559,
           "log_only": true
         },
         {
@@ -48574,6 +48757,24 @@
           "bank_question": null,
           "score": 0.8661,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a frozen treat"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 823,
+      "cluster_size": 5,
+      "canonical": "What's an example of a frozen treat?",
+      "variants": [
+        {
+          "text": "Name any one frozen treat",
+          "exact_bank": true,
+          "bank_question": "Name any one frozen treat",
+          "score": 0.8583,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -50076,10 +50277,10 @@
       "canonical": "What's an example of a game series that has more than five entries?",
       "variants": [
         {
-          "text": "Name one game series that has more than five entries",
+          "text": "Name an example of a game series that has more than five entries",
           "exact_bank": true,
-          "bank_question": "Name one game series that has more than five entries",
-          "score": 0.9375,
+          "bank_question": "Name an example of a game series that has more than five entries",
+          "score": 0.9804,
           "log_only": false
         },
         {
@@ -50087,13 +50288,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 1.0,
-          "log_only": true
-        },
-        {
-          "text": "Name an example of a game series that has more than five entries",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9804,
           "log_only": true
         },
         {
@@ -50109,6 +50303,28 @@
           "bank_question": null,
           "score": 0.9306,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a game series that has more than five entries"
+      ],
+      "constraint_signature": [
+        [
+          "has"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 851,
+      "cluster_size": 5,
+      "canonical": "What's an example of a game series that has more than five entries?",
+      "variants": [
+        {
+          "text": "Name one game series that has more than five entries",
+          "exact_bank": true,
+          "bank_question": "Name one game series that has more than five entries",
+          "score": 0.9375,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -50355,17 +50571,32 @@
           "bank_question": null,
           "score": 0.912,
           "log_only": true
-        },
-        {
-          "text": "Name one game that has a sequel",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.912,
-          "log_only": true
         }
       ],
       "bank_questions": [
         "Name any one game that has a sequel"
+      ],
+      "constraint_signature": [
+        [
+          "has"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 856,
+      "cluster_size": 5,
+      "canonical": "What's an example of a game that has a sequel?",
+      "variants": [
+        {
+          "text": "Name one game that has a sequel",
+          "exact_bank": true,
+          "bank_question": "Name one game that has a sequel",
+          "score": 0.912,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name one game that has a sequel"
       ],
       "constraint_signature": [
         [
@@ -57464,10 +57695,10 @@
       "canonical": "What's an example of a legendary sword?",
       "variants": [
         {
-          "text": "Name any one legendary sword",
+          "text": "Name any legendary sword",
           "exact_bank": true,
-          "bank_question": "Name any one legendary sword",
-          "score": 0.8694,
+          "bank_question": "Name any legendary sword",
+          "score": 0.877,
           "log_only": false
         },
         {
@@ -57485,18 +57716,29 @@
           "log_only": true
         },
         {
-          "text": "Name any legendary sword",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.877,
-          "log_only": true
-        },
-        {
           "text": "Name one legendary sword",
           "exact_bank": false,
           "bank_question": null,
           "score": 0.877,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name any legendary sword"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 993,
+      "cluster_size": 5,
+      "canonical": "What's an example of a legendary sword?",
+      "variants": [
+        {
+          "text": "Name any one legendary sword",
+          "exact_bank": true,
+          "bank_question": "Name any one legendary sword",
+          "score": 0.8694,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -59358,13 +59600,6 @@
           "log_only": true
         },
         {
-          "text": "Name any one monster from myth",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8768,
-          "log_only": true
-        },
-        {
           "text": "Name one monster from myth",
           "exact_bank": false,
           "bank_question": null,
@@ -59396,6 +59631,28 @@
       ],
       "bank_questions": [
         "Name any monster from myth"
+      ],
+      "constraint_signature": [
+        [
+          "from"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 1030,
+      "cluster_size": 5,
+      "canonical": "What's an example of a monster from myth?",
+      "variants": [
+        {
+          "text": "Name any one monster from myth",
+          "exact_bank": true,
+          "bank_question": "Name any one monster from myth",
+          "score": 0.8768,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one monster from myth"
       ],
       "constraint_signature": [
         [
@@ -60660,10 +60917,10 @@
       "canonical": "What's an example of a mythical creature with wings?",
       "variants": [
         {
-          "text": "What's an example of a mythical creature with wings?",
+          "text": "Name any one mythical creature with wings",
           "exact_bank": true,
-          "bank_question": "What's an example of a mythical creature with wings?",
-          "score": 1.0,
+          "bank_question": "Name any one mythical creature with wings",
+          "score": 0.9038,
           "log_only": false
         },
         {
@@ -60681,18 +60938,33 @@
           "log_only": true
         },
         {
-          "text": "Name any one mythical creature with wings",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9038,
-          "log_only": true
-        },
-        {
           "text": "Name one mythical creature with wings",
           "exact_bank": false,
           "bank_question": null,
           "score": 0.9109,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name any one mythical creature with wings"
+      ],
+      "constraint_signature": [
+        [
+          "with"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 1055,
+      "cluster_size": 5,
+      "canonical": "What's an example of a mythical creature with wings?",
+      "variants": [
+        {
+          "text": "What's an example of a mythical creature with wings?",
+          "exact_bank": true,
+          "bank_question": "What's an example of a mythical creature with wings?",
+          "score": 1.0,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -61927,10 +62199,10 @@
       "canonical": "What's an example of a pastry filled with fruit?",
       "variants": [
         {
-          "text": "What's an example of a pastry filled with fruit?",
+          "text": "Name any one pastry filled with fruit",
           "exact_bank": true,
-          "bank_question": "What's an example of a pastry filled with fruit?",
-          "score": 1.0,
+          "bank_question": "Name any one pastry filled with fruit",
+          "score": 0.8971,
           "log_only": false
         },
         {
@@ -61938,13 +62210,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 0.9651,
-          "log_only": true
-        },
-        {
-          "text": "Name any one pastry filled with fruit",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8971,
           "log_only": true
         },
         {
@@ -61960,6 +62225,28 @@
           "bank_question": null,
           "score": 0.9043,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name any one pastry filled with fruit"
+      ],
+      "constraint_signature": [
+        [
+          "with"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 1079,
+      "cluster_size": 5,
+      "canonical": "What's an example of a pastry filled with fruit?",
+      "variants": [
+        {
+          "text": "What's an example of a pastry filled with fruit?",
+          "exact_bank": true,
+          "bank_question": "What's an example of a pastry filled with fruit?",
+          "score": 1.0,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -66113,10 +66400,10 @@
       "canonical": "What's an example of a real-life language that uses a non-Latin writing system?",
       "variants": [
         {
-          "text": "Name any real-life language that uses a non-Latin writing system",
+          "text": "Name an example of a real-life language that uses a non-Latin writing system",
           "exact_bank": true,
-          "bank_question": "Name any real-life language that uses a non-Latin writing system",
-          "score": 0.95,
+          "bank_question": "Name an example of a real-life language that uses a non-Latin writing system",
+          "score": 0.9829,
           "log_only": false
         },
         {
@@ -66127,18 +66414,29 @@
           "log_only": true
         },
         {
-          "text": "Name an example of a real-life language that uses a non-Latin writing system",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9829,
-          "log_only": true
-        },
-        {
           "text": "Name any one real-life language that uses a non-Latin writing system",
           "exact_bank": false,
           "bank_question": null,
           "score": 0.9442,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a real-life language that uses a non-Latin writing system"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1160,
+      "cluster_size": 5,
+      "canonical": "What's an example of a real-life language that uses a non-Latin writing system?",
+      "variants": [
+        {
+          "text": "Name any real-life language that uses a non-Latin writing system",
+          "exact_bank": true,
+          "bank_question": "Name any real-life language that uses a non-Latin writing system",
+          "score": 0.95,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -67421,9 +67719,9 @@
       "canonical": "What's an example of a road trip game?",
       "variants": [
         {
-          "text": "Name one road trip game",
+          "text": "Name any road trip game",
           "exact_bank": true,
-          "bank_question": "Name one road trip game",
+          "bank_question": "Name any road trip game",
           "score": 0.8771,
           "log_only": false
         },
@@ -67447,13 +67745,24 @@
           "bank_question": null,
           "score": 0.869,
           "log_only": true
-        },
+        }
+      ],
+      "bank_questions": [
+        "Name any road trip game"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1186,
+      "cluster_size": 5,
+      "canonical": "What's an example of a road trip game?",
+      "variants": [
         {
-          "text": "Name any road trip game",
-          "exact_bank": false,
-          "bank_question": null,
+          "text": "Name one road trip game",
+          "exact_bank": true,
+          "bank_question": "Name one road trip game",
           "score": 0.8771,
-          "log_only": true
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -68550,10 +68859,10 @@
       "canonical": "What's an example of a scientific field?",
       "variants": [
         {
-          "text": "Name any one scientific field",
+          "text": "Name an example of a scientific field",
           "exact_bank": true,
-          "bank_question": "Name any one scientific field",
-          "score": 0.8732,
+          "bank_question": "Name an example of a scientific field",
+          "score": 0.9578,
           "log_only": false
         },
         {
@@ -68564,18 +68873,29 @@
           "log_only": true
         },
         {
-          "text": "Name an example of a scientific field",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9578,
-          "log_only": true
-        },
-        {
           "text": "Name any scientific field",
           "exact_bank": false,
           "bank_question": null,
           "score": 0.8808,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a scientific field"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1207,
+      "cluster_size": 5,
+      "canonical": "What's an example of a scientific field?",
+      "variants": [
+        {
+          "text": "Name any one scientific field",
+          "exact_bank": true,
+          "bank_question": "Name any one scientific field",
+          "score": 0.8732,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -68737,17 +69057,28 @@
           "bank_question": null,
           "score": 0.9529,
           "log_only": true
-        },
-        {
-          "text": "Name any sea creature",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.864,
-          "log_only": true
         }
       ],
       "bank_questions": [
         "Name any one sea creature"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1210,
+      "cluster_size": 5,
+      "canonical": "What's an example of a sea creature?",
+      "variants": [
+        {
+          "text": "Name any sea creature",
+          "exact_bank": true,
+          "bank_question": "Name any sea creature",
+          "score": 0.864,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any sea creature"
       ],
       "constraint_signature": []
     },
@@ -71861,6 +72192,13 @@
       "canonical": "What's an example of a song that has a question in the title?",
       "variants": [
         {
+          "text": "Name any one song that has a question in the title",
+          "exact_bank": true,
+          "bank_question": "Name any one song that has a question in the title",
+          "score": 0.9279,
+          "log_only": false
+        },
+        {
           "text": "What's an example of a song that has a question in the title?",
           "exact_bank": false,
           "bank_question": null,
@@ -71872,13 +72210,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 0.9773,
-          "log_only": true
-        },
-        {
-          "text": "Name any one song that has a question in the title",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9279,
           "log_only": true
         },
         {
@@ -71896,7 +72227,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "Name any one song that has a question in the title"
+      ],
       "constraint_signature": [
         [
           "has"
@@ -75145,10 +75478,10 @@
       "variants": [
         {
           "text": "What's an example of a sports term for a score?",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "What's an example of a sports term for a score?",
           "score": 1.0,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name an example of a sports term for a score",
@@ -75179,7 +75512,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "What's an example of a sports term for a score?"
+      ],
       "constraint_signature": []
     },
     {
@@ -89477,6 +89812,13 @@
       "canonical": "What's an example of an animal with gills?",
       "variants": [
         {
+          "text": "Name any animal with gills",
+          "exact_bank": true,
+          "bank_question": "Name any animal with gills",
+          "score": 0.8828,
+          "log_only": false
+        },
+        {
           "text": "What's an example of an animal with gills?",
           "exact_bank": false,
           "bank_question": null,
@@ -89488,13 +89830,6 @@
           "exact_bank": false,
           "bank_question": null,
           "score": 0.9567,
-          "log_only": true
-        },
-        {
-          "text": "Name any animal with gills",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8828,
           "log_only": true
         },
         {
@@ -89512,7 +89847,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "Name any animal with gills"
+      ],
       "constraint_signature": [
         [
           "with"
@@ -94923,18 +95260,11 @@
       "canonical": "What's an example of a diet?",
       "variants": [
         {
-          "text": "Name any diet",
-          "exact_bank": true,
-          "bank_question": "Name any diet",
-          "score": 0.811,
-          "log_only": false
-        },
-        {
           "text": "Name an example of a diet",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "Name an example of a diet",
           "score": 0.9387,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name one diet",
@@ -94942,6 +95272,24 @@
           "bank_question": null,
           "score": 0.811,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a diet"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1710,
+      "cluster_size": 4,
+      "canonical": "What's an example of a diet?",
+      "variants": [
+        {
+          "text": "Name any diet",
+          "exact_bank": true,
+          "bank_question": "Name any diet",
+          "score": 0.811,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -98426,10 +98774,10 @@
       "canonical": "What's an example of a soup?",
       "variants": [
         {
-          "text": "Name any soup",
+          "text": "Name an example of a soup",
           "exact_bank": true,
-          "bank_question": "Name any soup",
-          "score": 0.811,
+          "bank_question": "Name an example of a soup",
+          "score": 0.9387,
           "log_only": false
         },
         {
@@ -98438,13 +98786,24 @@
           "bank_question": null,
           "score": 1.0,
           "log_only": true
-        },
+        }
+      ],
+      "bank_questions": [
+        "Name an example of a soup"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1790,
+      "cluster_size": 4,
+      "canonical": "What's an example of a soup?",
+      "variants": [
         {
-          "text": "Name an example of a soup",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9387,
-          "log_only": true
+          "text": "Name any soup",
+          "exact_bank": true,
+          "bank_question": "Name any soup",
+          "score": 0.811,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -101918,13 +102277,6 @@
           "log_only": false
         },
         {
-          "text": "Name any one thing you use for writing",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.8946,
-          "log_only": true
-        },
-        {
           "text": "Name one thing you use for writing",
           "exact_bank": false,
           "bank_question": null,
@@ -101934,6 +102286,24 @@
       ],
       "bank_questions": [
         "Name an example of a thing you use for writing"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 1866,
+      "cluster_size": 4,
+      "canonical": "What's an example of a thing you use for writing?",
+      "variants": [
+        {
+          "text": "Name any one thing you use for writing",
+          "exact_bank": true,
+          "bank_question": "Name any one thing you use for writing",
+          "score": 0.8946,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name any one thing you use for writing"
       ],
       "constraint_signature": []
     },
@@ -108775,18 +109145,11 @@
       "canonical": "What's something people draw with?",
       "variants": [
         {
-          "text": "What's one thing people draw with?",
-          "exact_bank": true,
-          "bank_question": "What's one thing people draw with?",
-          "score": 0.9559,
-          "log_only": false
-        },
-        {
           "text": "Name a thing people draw with",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "Name a thing people draw with",
           "score": 0.9167,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name one thing people draw with",
@@ -108794,6 +109157,28 @@
           "bank_question": null,
           "score": 0.9115,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name a thing people draw with"
+      ],
+      "constraint_signature": [
+        [
+          "with"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 2020,
+      "cluster_size": 4,
+      "canonical": "What's something people draw with?",
+      "variants": [
+        {
+          "text": "What's one thing people draw with?",
+          "exact_bank": true,
+          "bank_question": "What's one thing people draw with?",
+          "score": 0.9559,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -118121,13 +118506,6 @@
           "log_only": true
         },
         {
-          "text": "Name one thing people use to keep things upright",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9423,
-          "log_only": true
-        },
-        {
           "text": "What's one thing people use to keep things upright?",
           "exact_bank": false,
           "bank_question": null,
@@ -118137,6 +118515,24 @@
       ],
       "bank_questions": [
         "Name a thing people use to keep things upright"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 2227,
+      "cluster_size": 4,
+      "canonical": "What's something people use to keep things upright?",
+      "variants": [
+        {
+          "text": "Name one thing people use to keep things upright",
+          "exact_bank": true,
+          "bank_question": "Name one thing people use to keep things upright",
+          "score": 0.9423,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name one thing people use to keep things upright"
       ],
       "constraint_signature": []
     },
@@ -119293,18 +119689,11 @@
       "canonical": "What's something sold as a stick or in sticks?",
       "variants": [
         {
-          "text": "What's one thing sold as a stick or in sticks?",
-          "exact_bank": true,
-          "bank_question": "What's one thing sold as a stick or in sticks?",
-          "score": 0.9669,
-          "log_only": false
-        },
-        {
           "text": "Name a thing sold as a stick or in sticks",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "Name a thing sold as a stick or in sticks",
           "score": 0.9383,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name one thing sold as a stick or in sticks",
@@ -119312,6 +119701,28 @@
           "bank_question": null,
           "score": 0.9313,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name a thing sold as a stick or in sticks"
+      ],
+      "constraint_signature": [
+        [
+          "or"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 2254,
+      "cluster_size": 4,
+      "canonical": "What's something sold as a stick or in sticks?",
+      "variants": [
+        {
+          "text": "What's one thing sold as a stick or in sticks?",
+          "exact_bank": true,
+          "bank_question": "What's one thing sold as a stick or in sticks?",
+          "score": 0.9669,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -119865,10 +120276,10 @@
       "canonical": "What's something that brings bad luck?",
       "variants": [
         {
-          "text": "What's something that brings bad luck?",
+          "text": "Name one thing that brings bad luck",
           "exact_bank": true,
-          "bank_question": "What's something that brings bad luck?",
-          "score": 1.0,
+          "bank_question": "Name one thing that brings bad luck",
+          "score": 0.9265,
           "log_only": false
         },
         {
@@ -119879,18 +120290,29 @@
           "log_only": true
         },
         {
-          "text": "Name one thing that brings bad luck",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9265,
-          "log_only": true
-        },
-        {
           "text": "What's one thing that brings bad luck?",
           "exact_bank": false,
           "bank_question": null,
           "score": 0.9601,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name one thing that brings bad luck"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 2266,
+      "cluster_size": 4,
+      "canonical": "What's something that brings bad luck?",
+      "variants": [
+        {
+          "text": "What's something that brings bad luck?",
+          "exact_bank": true,
+          "bank_question": "What's something that brings bad luck?",
+          "score": 1.0,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -124329,10 +124751,10 @@
       "canonical": "What's something with a legal minimum age?",
       "variants": [
         {
-          "text": "What's something with a legal minimum age?",
+          "text": "What's one thing with a legal minimum age?",
           "exact_bank": true,
-          "bank_question": "What's something with a legal minimum age?",
-          "score": 1.0,
+          "bank_question": "What's one thing with a legal minimum age?",
+          "score": 0.9643,
           "log_only": false
         },
         {
@@ -124348,13 +124770,28 @@
           "bank_question": null,
           "score": 0.929,
           "log_only": true
-        },
+        }
+      ],
+      "bank_questions": [
+        "What's one thing with a legal minimum age?"
+      ],
+      "constraint_signature": [
+        [
+          "with"
+        ]
+      ]
+    },
+    {
+      "cluster_id": 2366,
+      "cluster_size": 4,
+      "canonical": "What's something with a legal minimum age?",
+      "variants": [
         {
-          "text": "What's one thing with a legal minimum age?",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9643,
-          "log_only": true
+          "text": "What's something with a legal minimum age?",
+          "exact_bank": true,
+          "bank_question": "What's something with a legal minimum age?",
+          "score": 1.0,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -126323,13 +126760,6 @@
           "log_only": false
         },
         {
-          "text": "What's something you can paint?",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 1.0,
-          "log_only": true
-        },
-        {
           "text": "Name one thing you can paint",
           "exact_bank": false,
           "bank_question": null,
@@ -126346,6 +126776,24 @@
       ],
       "bank_questions": [
         "Name a thing you can paint"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 2408,
+      "cluster_size": 4,
+      "canonical": "What's something you can paint?",
+      "variants": [
+        {
+          "text": "What's something you can paint?",
+          "exact_bank": true,
+          "bank_question": "What's something you can paint?",
+          "score": 1.0,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "What's something you can paint?"
       ],
       "constraint_signature": []
     },
@@ -126994,17 +127442,28 @@
           "bank_question": null,
           "score": 0.9025,
           "log_only": true
-        },
-        {
-          "text": "What's one thing you can shake?",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9516,
-          "log_only": true
         }
       ],
       "bank_questions": [
         "Name a thing you can shake"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 2423,
+      "cluster_size": 4,
+      "canonical": "What's something you can shake?",
+      "variants": [
+        {
+          "text": "What's one thing you can shake?",
+          "exact_bank": true,
+          "bank_question": "What's one thing you can shake?",
+          "score": 0.9516,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "What's one thing you can shake?"
       ],
       "constraint_signature": []
     },
@@ -129352,13 +129811,6 @@
           "log_only": true
         },
         {
-          "text": "Name one thing you see in the sky at sunset",
-          "exact_bank": false,
-          "bank_question": null,
-          "score": 0.9397,
-          "log_only": true
-        },
-        {
           "text": "What's one thing you see in the sky at sunset?",
           "exact_bank": false,
           "bank_question": null,
@@ -129368,6 +129820,24 @@
       ],
       "bank_questions": [
         "Name a thing you see in the sky at sunset"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 2478,
+      "cluster_size": 4,
+      "canonical": "What's something you see in the sky at sunset?",
+      "variants": [
+        {
+          "text": "Name one thing you see in the sky at sunset",
+          "exact_bank": true,
+          "bank_question": "Name one thing you see in the sky at sunset",
+          "score": 0.9397,
+          "log_only": false
+        }
+      ],
+      "bank_questions": [
+        "Name one thing you see in the sky at sunset"
       ],
       "constraint_signature": []
     },
@@ -131508,18 +131978,11 @@
       "canonical": "Name one kind of surgery",
       "variants": [
         {
-          "text": "Name one kind of surgery",
-          "exact_bank": true,
-          "bank_question": "Name one kind of surgery",
-          "score": 1.0,
-          "log_only": false
-        },
-        {
           "text": "Name any kind of surgery",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "Name any kind of surgery",
           "score": 0.9479,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name any one kind of surgery",
@@ -131527,6 +131990,24 @@
           "bank_question": null,
           "score": 0.9712,
           "log_only": true
+        }
+      ],
+      "bank_questions": [
+        "Name any kind of surgery"
+      ],
+      "constraint_signature": []
+    },
+    {
+      "cluster_id": 2540,
+      "cluster_size": 3,
+      "canonical": "Name one kind of surgery",
+      "variants": [
+        {
+          "text": "Name one kind of surgery",
+          "exact_bank": true,
+          "bank_question": "Name one kind of surgery",
+          "score": 1.0,
+          "log_only": false
         }
       ],
       "bank_questions": [
@@ -134373,10 +134854,10 @@
       "variants": [
         {
           "text": "Name one type of weather",
-          "exact_bank": false,
-          "bank_question": null,
+          "exact_bank": true,
+          "bank_question": "Name one type of weather",
           "score": 1.0,
-          "log_only": true
+          "log_only": false
         },
         {
           "text": "Name any one type of weather",
@@ -134393,7 +134874,9 @@
           "log_only": true
         }
       ],
-      "bank_questions": [],
+      "bank_questions": [
+        "Name one type of weather"
+      ],
       "constraint_signature": []
     },
     {

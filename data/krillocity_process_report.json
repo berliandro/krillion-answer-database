@@ -1,69 +1,70 @@
 {
-  "generated_at": "2026-11-27T18:15:38.165780+00:00",
+  "generated_at": "2026-12-10T13:18:07.668105+00:00",
   "prompt_dedupe": {
-    "lines": 12975,
-    "exact_unique": 12972,
-    "clusters": 2752,
-    "multi_variant_clusters": 2715,
-    "variants_collapsed": 10220
+    "lines": 13070,
+    "exact_unique": 13067,
+    "clusters": 2766,
+    "multi_variant_clusters": 2731,
+    "variants_collapsed": 10301
   },
   "logs": {
     "evidence": {
-      "lines": 3886,
+      "lines": 4036,
       "outcomes": {
         "": 46,
-        "ok": 3814,
+        "ok": 3949,
         "below-100": 21,
-        "refused": 5
+        "refused": 20
       },
       "modes": {
-        "classic": 3665,
-        "multiplayer": 219,
-        "krillocity": 2
+        "classic": 3673,
+        "multiplayer": 346,
+        "krillocity": 17
       },
       "below_100": 21
     },
     "prompt_review": {
-      "lines": 4396,
+      "lines": 2593,
       "kinds": {
-        "ambiguous": 4225,
-        "no-match": 46,
-        "low-score": 21,
-        "refused": 5,
-        "krillocity-race-prompt": 97,
+        "ambiguous": 1925,
+        "no-match": 17,
+        "low-score": 9,
+        "refused": 20,
+        "krillocity-race-prompt": 620,
         "krillocity-bank-match": 2
       },
-      "zero_match": 46
+      "zero_match": 17
     },
     "bot_log": {
-      "lines": 216,
+      "lines": 5491,
       "events": {
-        "bot-start": 93,
-        "krillocity-open": 49,
+        "krillocity-rivals-captured": 4998,
+        "bot-start": 224,
+        "krillocity-open": 101,
+        "room-select": 64,
+        "krillocity-multi-open": 25,
+        "mode-change": 21,
         "duel-start": 20,
         "duel-requeue": 16,
-        "mode-change": 12,
-        "krillocity-start": 9,
+        "krillocity-start": 12,
         "duel-queue": 6,
-        "room-select": 5,
-        "classic-bank-capture": 4,
-        "krillocity-multi-open": 2
+        "classic-bank-capture": 4
       }
     },
     "failed_prompts": {
-      "lines": 71
+      "lines": 86
     },
     "corrections": {
       "lines": 0
     },
     "learned": {
-      "lines": 6279
+      "lines": 6324
     },
     "krillocity_answers": {
-      "lines": 3249,
-      "matched": 3249,
+      "lines": 32446,
+      "matched": 32446,
       "zero_match": 0,
-      "unique_answers": 3226
+      "unique_answers": 32050
     }
   },
   "policy": "aliases logged only; banks never merged; other-player answers never imported"
